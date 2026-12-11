@@ -98,7 +98,7 @@ async function dashboard() {
     ${kpi(m.verifiedTriggers, 'Verified funding triggers', 'Two independent sources + date')}
     ${kpi(m.financeIdentified, 'Finance decision-maker identified', 'Sourced CFO / finance head')}
     ${kpi(m.readyForOutreach, 'Ready for outreach', `${m.readyToDraft} ready to draft`)}
-    ${kpi(m.priorityTargets, 'Priority outreach targets', m.priorityTargets === 5 ? `${m.candidatePool} more in the candidate pool` : `Expected exactly 5 · ${m.candidatePool} in the candidate pool`)}
+    ${kpi(m.priorityTargets, 'Priority outreach targets', (m.priorityTargets === 5 ? '' : 'Expected exactly 5 · ') + `${m.candidatePool} candidates, ${m.watchlist} on watchlist`)}
     ${kpi(m.needsVerification, 'Need verification', 'Trigger or finance contact unconfirmed')}
     ${kpi(m.draftsGenerated, 'Outreach messages drafted', 'Not sent')}
     ${kpi(m.followUpsPending, 'Follow-ups pending', `${m.followUpsOverdue} overdue`)}
@@ -127,7 +127,7 @@ async function discover() {
     ${sel('stage', 'All funding stages', stages.map((s) => [s, s]), F.stage)}
     ${sel('expansion', 'Any expansion activity', [['stores', 'Stores'], ['outlets', 'Outlets'], ['offline', 'Offline retail'], ['quick-commerce', 'Quick commerce'], ['manufacturing', 'Manufacturing'], ['none', 'None confirmed']], F.expansion)}
     ${sel('trig', 'Any verification', [['Verified', 'Verified'], ['Single source', 'Single source'], ['Unverified', 'Unverified']], F.trig)}
-    <select id="pool" aria-label="List"><option value="qualified" ${F.pool === 'qualified' ? 'selected' : ''}>Qualified list</option><option value="pool" ${F.pool === 'pool' ? 'selected' : ''}>Candidate pool</option><option value="all" ${F.pool === 'all' ? 'selected' : ''}>Everything</option></select>
+    <select id="pool" aria-label="List"><option value="qualified" ${F.pool === 'qualified' ? 'selected' : ''}>Qualified list</option><option value="pool" ${F.pool === 'pool' ? 'selected' : ''}>Candidate pool</option><option value="watch" ${F.pool === 'watch' ? 'selected' : ''}>Watchlist</option><option value="all" ${F.pool === 'all' ? 'selected' : ''}>Everything</option></select>
     ${sel('fit', 'Any market fit', [['in', 'Good fit'], ['weak', 'Weak fit'], ['off', 'Off-market']], F.fit)}
     <label class="small" style="display:flex;gap:6px;align-items:center;margin:0">From <input type="date" id="from" value="${esc(F.from)}" style="width:auto"></label>
     <label class="small" style="display:flex;gap:6px;align-items:center;margin:0">To <input type="date" id="to" value="${esc(F.to)}" style="width:auto"></label>
@@ -136,9 +136,10 @@ async function discover() {
   <div id="results"></div>`;
   const draw = () => {
     const rows = list.filter((c) => {
-      const inPool = c.researchStatus === 'Candidate pool';
-      if (F.pool === 'qualified' && inPool) return false;
-      if (F.pool === 'pool' && !inPool) return false;
+      const rs = c.researchStatus;
+      if (F.pool === 'qualified' && (rs === 'Candidate pool' || rs === 'Watchlist')) return false;
+      if (F.pool === 'pool' && rs !== 'Candidate pool') return false;
+      if (F.pool === 'watch' && rs !== 'Watchlist') return false;
       if (F.q && !c.name.toLowerCase().includes(F.q.toLowerCase())) return false;
       if (F.industry && c.industry !== F.industry) return false;
       if (F.stage && stageOf(c.fundingRound) !== F.stage) return false;
@@ -184,7 +185,7 @@ async function company(id) {
   view.innerHTML = `
   <p class="small"><a href="#/discover">← Companies</a></p>
   <div class="page-head"><div><h1>${esc(c.name)}</h1><p class="sub">${esc(c.industry || 'Industry not recorded')}${c.hq ? ' · ' + esc(c.hq) : ''}</p>
-    <div class="actions">${badge('Trigger: ' + a.triggerStatus, trigKind[a.triggerStatus])}${badge('Finance: ' + a.financeStatus, finKind[a.financeStatus])}${badge(fitLabel[a.marketFit], fitKind[a.marketFit])}${a.outdated ? badge('Outside date range', 'bad') : ''}${c.priority ? badge('Priority target', 'info') : ''}${c.researchStatus === 'Candidate pool' ? badge('Candidate pool', 'warn') : ''}</div></div>
+    <div class="actions">${badge('Trigger: ' + a.triggerStatus, trigKind[a.triggerStatus])}${badge('Finance: ' + a.financeStatus, finKind[a.financeStatus])}${badge(fitLabel[a.marketFit], fitKind[a.marketFit])}${a.outdated ? badge('Outside date range', 'bad') : ''}${c.priority ? badge('Priority target', 'info') : ''}${c.researchStatus === 'Candidate pool' ? badge('Candidate pool', 'warn') : ''}${c.researchStatus === 'Watchlist' ? badge('Watchlist: no recent trigger', 'warn') : ''}</div></div>
     <div class="actions"><a class="btn" href="#/outreach/${esc(c.id)}">Draft outreach</a><button class="btn" id="edit">Edit research</button><button class="btn danger" id="del">Delete</button></div></div>
   <div class="grid detail" id="body">
     <div class="grid">
