@@ -48,6 +48,7 @@ const FIELDS = [
   ['linkedinUrl', 'LinkedIn URL (only if verified)', 'url'], ['whyNow', 'Why now?', 'area', 'wide'],
   ['relevance', 'Volopay relevance', 'area', 'wide'], ['channel', 'Recommended outreach channel', 'text'],
   ['fundingHistory', 'Funding history', 'area', 'wide'], ['notes', 'Notes', 'area', 'wide'],
+  ['priority', 'Priority outreach target (keep exactly five)', 'prio'],
 ];
 function formHtml(c = {}) {
   return `<div class="form-grid">${FIELDS.map(([k, label, type, wide]) => {
@@ -57,6 +58,7 @@ function formHtml(c = {}) {
     let input;
     if (type === 'area') input = `<textarea id="${id}" name="${k}" rows="3">${esc(v)}</textarea>`;
     else if (type === 'fit') input = `<select id="${id}" name="${k}"><option value="">Auto (from expansion tags)</option>${['in', 'weak', 'off'].map((o) => `<option value="${o}" ${v === o ? 'selected' : ''}>${fitLabel[o]}</option>`).join('')}</select>`;
+    else if (type === 'prio') input = `<select id="${id}" name="${k}"><option value="false" ${!c.priority ? 'selected' : ''}>No</option><option value="true" ${c.priority ? 'selected' : ''}>Yes</option></select>`;
     else input = `<input id="${id}" name="${k}" type="${type === 'url' ? 'url' : 'text'}" value="${esc(v)}" ${k === 'name' ? 'required' : ''}>`;
     return `<div class="field ${wide || ''}"><label for="${id}">${esc(label)}</label>${input}</div>`;
   }).join('')}</div>`;
@@ -96,6 +98,7 @@ async function dashboard() {
     ${kpi(m.verifiedTriggers, 'Verified funding triggers', 'Two independent sources + date')}
     ${kpi(m.financeIdentified, 'Finance decision-maker identified', 'Sourced CFO / finance head')}
     ${kpi(m.readyForOutreach, 'Ready for outreach', `${m.readyToDraft} ready to draft`)}
+    ${kpi(m.priorityTargets, 'Priority outreach targets', m.priorityTargets === 5 ? `${m.candidatePool} more in the candidate pool` : `Expected exactly 5 · ${m.candidatePool} in the candidate pool`)}
     ${kpi(m.needsVerification, 'Need verification', 'Trigger or finance contact unconfirmed')}
     ${kpi(m.draftsGenerated, 'Outreach messages drafted', 'Not sent')}
     ${kpi(m.followUpsPending, 'Follow-ups pending', `${m.followUpsOverdue} overdue`)}
@@ -109,7 +112,7 @@ async function dashboard() {
 }
 
 /* ---------- Discover ---------- */
-const F = { q: '', industry: '', stage: '', expansion: '', from: '', to: '', trig: '', fit: '' };
+const F = { pool: 'qualified', q: '', industry: '', stage: '', expansion: '', from: '', to: '', trig: '', fit: '' };
 async function discover() {
   const list = await api('/api/companies');
   const industries = [...new Set(list.map((c) => c.industry).filter(Boolean))].sort();
@@ -124,6 +127,7 @@ async function discover() {
     ${sel('stage', 'All funding stages', stages.map((s) => [s, s]), F.stage)}
     ${sel('expansion', 'Any expansion activity', [['stores', 'Stores'], ['outlets', 'Outlets'], ['offline', 'Offline retail'], ['quick-commerce', 'Quick commerce'], ['manufacturing', 'Manufacturing'], ['none', 'None confirmed']], F.expansion)}
     ${sel('trig', 'Any verification', [['Verified', 'Verified'], ['Single source', 'Single source'], ['Unverified', 'Unverified']], F.trig)}
+    <select id="pool" aria-label="List"><option value="qualified" ${F.pool === 'qualified' ? 'selected' : ''}>Qualified list</option><option value="pool" ${F.pool === 'pool' ? 'selected' : ''}>Candidate pool</option><option value="all" ${F.pool === 'all' ? 'selected' : ''}>Everything</option></select>
     ${sel('fit', 'Any market fit', [['in', 'Good fit'], ['weak', 'Weak fit'], ['off', 'Off-market']], F.fit)}
     <label class="small" style="display:flex;gap:6px;align-items:center;margin:0">From <input type="date" id="from" value="${esc(F.from)}" style="width:auto"></label>
     <label class="small" style="display:flex;gap:6px;align-items:center;margin:0">To <input type="date" id="to" value="${esc(F.to)}" style="width:auto"></label>
@@ -132,6 +136,9 @@ async function discover() {
   <div id="results"></div>`;
   const draw = () => {
     const rows = list.filter((c) => {
+      const inPool = c.researchStatus === 'Candidate pool';
+      if (F.pool === 'qualified' && inPool) return false;
+      if (F.pool === 'pool' && !inPool) return false;
       if (F.q && !c.name.toLowerCase().includes(F.q.toLowerCase())) return false;
       if (F.industry && c.industry !== F.industry) return false;
       if (F.stage && stageOf(c.fundingRound) !== F.stage) return false;
@@ -145,15 +152,15 @@ async function discover() {
       return true;
     });
     $('#results').innerHTML = rows.length ? `<div class="table-wrap"><table><thead><tr><th>Company</th><th>Industry</th><th>Funding</th><th>Announced</th><th>Trigger</th><th>Finance contact</th><th>Market fit</th><th>Score</th></tr></thead><tbody>
-      ${rows.map((c) => `<tr class="click" data-id="${esc(c.id)}"><td><a href="#/company/${esc(c.id)}"><strong>${esc(c.name)}</strong></a><br><span class="muted small">${esc(c.hq || '')}</span></td><td>${esc(c.industry)}</td><td>${esc(trigText(c))}</td><td>${esc(c.fundingDate || 'UNVERIFIED')}${c.audit.outdated ? '<br>' + badge('Outside date range', 'bad') : ''}</td><td>${badge(c.audit.triggerStatus, trigKind[c.audit.triggerStatus])}</td><td>${badge(c.audit.financeStatus, finKind[c.audit.financeStatus])}</td><td>${badge(fitLabel[c.audit.marketFit], fitKind[c.audit.marketFit])}</td><td><strong>${c.audit.score}</strong></td></tr>`).join('')}</tbody></table></div>
+      ${rows.map((c) => `<tr class="click" data-id="${esc(c.id)}"><td><a href="#/company/${esc(c.id)}"><strong>${esc(c.name)}</strong></a> ${c.priority ? badge('Priority', 'info') : ''}<br><span class="muted small">${esc(c.hq || '')}</span></td><td>${esc(c.industry)}</td><td>${esc(trigText(c))}</td><td>${esc(c.fundingDate || 'UNVERIFIED')}${c.audit.outdated ? '<br>' + badge('Outside date range', 'bad') : ''}</td><td>${badge(c.audit.triggerStatus, trigKind[c.audit.triggerStatus])}</td><td>${badge(c.audit.financeStatus, finKind[c.audit.financeStatus])}</td><td>${badge(fitLabel[c.audit.marketFit], fitKind[c.audit.marketFit])}</td><td><strong>${c.audit.score}</strong></td></tr>`).join('')}</tbody></table></div>
       <p class="muted small">${rows.length} of ${list.length} companies</p>`
       : `<div class="card empty"><strong>${list.length ? 'No companies match these filters' : 'No companies yet'}</strong>${list.length ? 'Try clearing a filter.' : 'Add a company or import a research CSV.'}</div>`;
     $$('#results tr.click').forEach((tr) => tr.addEventListener('click', (e) => { if (e.target.tagName !== 'A') location.hash = '#/company/' + tr.dataset.id; }));
   };
   draw();
   const bind = (id, key) => $('#' + id).addEventListener(id === 'q' ? 'input' : 'change', (e) => { F[key] = e.target.value; draw(); });
-  [['q', 'q'], ['industry', 'industry'], ['stage', 'stage'], ['expansion', 'expansion'], ['trig', 'trig'], ['fit', 'fit'], ['from', 'from'], ['to', 'to']].forEach(([i, k]) => bind(i, k));
-  $('#clear').addEventListener('click', () => { Object.keys(F).forEach((k) => (F[k] = '')); discover(); });
+  [['q', 'q'], ['pool', 'pool'], ['industry', 'industry'], ['stage', 'stage'], ['expansion', 'expansion'], ['trig', 'trig'], ['fit', 'fit'], ['from', 'from'], ['to', 'to']].forEach(([i, k]) => bind(i, k));
+  $('#clear').addEventListener('click', () => { Object.keys(F).forEach((k) => (F[k] = k === 'pool' ? 'qualified' : '')); discover(); });
   $('#exp').addEventListener('click', () => (location.href = '/api/export/companies.csv'));
   $('#add').addEventListener('click', addModal);
 }
@@ -177,7 +184,7 @@ async function company(id) {
   view.innerHTML = `
   <p class="small"><a href="#/discover">← Companies</a></p>
   <div class="page-head"><div><h1>${esc(c.name)}</h1><p class="sub">${esc(c.industry || 'Industry not recorded')}${c.hq ? ' · ' + esc(c.hq) : ''}</p>
-    <div class="actions">${badge('Trigger: ' + a.triggerStatus, trigKind[a.triggerStatus])}${badge('Finance: ' + a.financeStatus, finKind[a.financeStatus])}${badge(fitLabel[a.marketFit], fitKind[a.marketFit])}${a.outdated ? badge('Outside date range', 'bad') : ''}</div></div>
+    <div class="actions">${badge('Trigger: ' + a.triggerStatus, trigKind[a.triggerStatus])}${badge('Finance: ' + a.financeStatus, finKind[a.financeStatus])}${badge(fitLabel[a.marketFit], fitKind[a.marketFit])}${a.outdated ? badge('Outside date range', 'bad') : ''}${c.priority ? badge('Priority target', 'info') : ''}${c.researchStatus === 'Candidate pool' ? badge('Candidate pool', 'warn') : ''}</div></div>
     <div class="actions"><a class="btn" href="#/outreach/${esc(c.id)}">Draft outreach</a><button class="btn" id="edit">Edit research</button><button class="btn danger" id="del">Delete</button></div></div>
   <div class="grid detail" id="body">
     <div class="grid">

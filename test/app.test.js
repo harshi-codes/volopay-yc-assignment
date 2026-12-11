@@ -190,3 +190,17 @@ test('every page source the UI needs is served and the UI has no inline script h
   for (const p of ['/', '/app.js', '/styles.css']) assert.equal((await fetch(base + p)).status, 200, p);
   assert.ok(!/\sonclick=/.test(fs.readFileSync(new URL('../ui/app.js', import.meta.url), 'utf8')), 'inline handlers would violate the CSP');
 });
+
+test('candidate pool companies are excluded from the headline numbers; priority flag is validated', async () => {
+  const before = (await j('/api/metrics')).data;
+  const add = await j('/api/companies', { method: 'POST', body: { name: 'Pool Test Co', researchStatus: 'Candidate pool', priority: false } });
+  assert.equal(add.status, 200);
+  const after = (await j('/api/metrics')).data;
+  assert.equal(after.total, before.total, 'pool companies are not counted as researched');
+  assert.equal(after.candidatePool, before.candidatePool + 1);
+  assert.equal((await j('/api/companies/' + add.data.id, { method: 'PUT', body: { priority: 'maybe' } })).status, 400);
+  await j('/api/companies/' + add.data.id, { method: 'PUT', body: { priority: 'true', researchStatus: 'Needs verification' } });
+  const m = (await j('/api/metrics')).data;
+  assert.equal(m.total, before.total + 1); assert.equal(m.priorityTargets, before.priorityTargets + 1);
+  await j('/api/companies/' + add.data.id, { method: 'DELETE' });
+});

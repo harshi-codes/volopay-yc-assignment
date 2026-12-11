@@ -1,0 +1,1221 @@
+{
+  "takenAt": "2026-12-11T06:38:44.213Z",
+  "note": "Live data before the hospitality/F&B strategy revision",
+  "config": {
+    "marketName": "Indian consumer brands expanding through stores, outlets and quick commerce",
+    "description": "D2C and omnichannel consumer brands in India that recently raised funding and are opening physical stores, outlets or entering quick commerce.",
+    "geography": "India",
+    "industries": [
+      "Food & beverage",
+      "Beauty & personal care",
+      "Fashion & accessories",
+      "Jewellery",
+      "Health & wellness",
+      "Home & kids"
+    ],
+    "stages": [
+      "Pre-Series A",
+      "Series A",
+      "Series B"
+    ],
+    "dateStart": "2026-10-12",
+    "dateEnd": "2026-12-11",
+    "minCompanies": 10,
+    "maxCompanies": 15,
+    "expansionSignals": [
+      "New stores or outlets",
+      "Quick-commerce launch",
+      "New manufacturing capacity",
+      "Offline retail entry"
+    ],
+    "financeRoles": [
+      "CFO",
+      "Head of Finance",
+      "VP Finance",
+      "Finance Controller"
+    ],
+    "requireTwoSources": true,
+    "extraInstructions": "",
+    "verificationRules": [
+      "Every claim needs a source URL a human can open.",
+      "Funding needs two independent sources on different websites; otherwise mark Single source.",
+      "If the date of the announcement cannot be confirmed, mark it UNVERIFIED.",
+      "Never invent a CFO or finance head. If none is found in a source, write \"NOT FOUND - verify on LinkedIn\".",
+      "A founder is not a CFO. Record founders separately.",
+      "Never invent LinkedIn URLs, websites or funding amounts. Leave them blank.",
+      "Separate verified facts from hypotheses and label hypotheses."
+    ]
+  },
+  "companies": [
+    {
+      "id": "344b68369b",
+      "name": "Boba Bhai",
+      "website": "https://www.bobabhai.com/",
+      "industry": "Bubble tea / QSR chain",
+      "hq": "",
+      "fundingRound": "Series B",
+      "fundingAmount": "$18M",
+      "fundingDate": "2026-11-19",
+      "fundingSourceUrl": "https://inc42.com/buzz/boba-bhai-bags-18-mn-to-build-a-multi-brand-qsr-chain/",
+      "confirmationSourceUrl": "https://yourstory.com/2026/11/boba-bhai-raises-18-million-in-series-b-round",
+      "leadInvestor": "Left Lane Capital",
+      "expansion": "Raised $18M Series B led by Left Lane Capital; plans 250-300 outlets in 12 months",
+      "expansionHighlight": "250-300 outlets planned over the next 12 months",
+      "expansionTags": [
+        "outlets"
+      ],
+      "expansionSourceUrl": "https://indianstartupnews.com/funding/bubble-tea-chain-boba-bhai-raises-18-million-eyes-250-300-outlets-within-12-months-12823439",
+      "marketFit": "in",
+      "founder": "Dhruv Kohli",
+      "founderSourceUrl": "https://inc42.com/buzz/boba-bhai-bags-18-mn-to-build-a-multi-brand-qsr-chain/",
+      "financeName": "Kishore SM",
+      "financeRole": "CFO",
+      "targetRole": "CFO",
+      "financeSourceUrl": "https://inc42.com/company/boba-bhai/people/",
+      "linkedinUrl": "",
+      "whyNow": "Hundreds of new outlets = outlet-level spend and vendor payments at once",
+      "relevance": "",
+      "painPoints": "",
+      "strategy": "",
+      "channel": "Email (CFO), then LinkedIn",
+      "fundingHistory": "Series A ₹40 Cr (per Inc42; other sources give a different amount and date)",
+      "contactName": "Kishore SM",
+      "contactDesignation": "CFO",
+      "researchStatus": "Needs verification",
+      "outreachStatus": "Drafted",
+      "lastContacted": "",
+      "followUpDate": "",
+      "notes": "Source CSV note: Audited 2026-12-11: Inc42 and YourStory pages fetched, both dated 2026-11-19. CFO name comes from one Inc42 company-profile page (an aggregator); confirm on LinkedIn.",
+      "drafts": {
+        "firstEmail": "Subject: 250+ outlets in 12 months — how will you see outlet spend?\nHi Kishore, congrats on the $18M Series B led by Left Lane. With 250-300 outlets planned over the next 12 months, every opening brings new vendors and day-to-day outlet spend. Volopay gives finance one place to issue cards, set approvals and see spend by outlet, synced to your accounting. Worth 15 minutes to see if it fits how you're planning to run openings?",
+        "liConnect": "",
+        "liFollowup": "",
+        "followupEmail": "Hi [Name], following up in case my note got buried. Since the round, the question we hear most is \"who approved this spend?\" — not hard to fix before it becomes a month-end puzzle. If useful, I can send a one-page checklist for the first 90 days after a raise, no call needed."
+      },
+      "createdAt": "2026-12-11T06:14:27.565Z",
+      "updatedAt": "2026-12-11T06:22:30.098Z",
+      "source": "data/targets.csv",
+      "audit": {
+        "triggerStatus": "Verified",
+        "financeStatus": "Aggregator only",
+        "marketFit": "in",
+        "ageDays": 22,
+        "outdated": false,
+        "flags": [
+          {
+            "severity": "medium",
+            "code": "finance_aggregator",
+            "msg": "Finance contact comes only from a data-aggregator profile. Add the verified LinkedIn URL to confirm before outreach."
+          },
+          {
+            "severity": "low",
+            "code": "no_hq",
+            "msg": "Headquarters missing."
+          }
+        ],
+        "completeness": 84,
+        "missing": [
+          "Headquarters",
+          "LinkedIn URL",
+          "Volopay relevance"
+        ],
+        "score": 88,
+        "breakdown": [
+          {
+            "label": "Funding trigger",
+            "points": 30
+          },
+          {
+            "label": "Finance decision-maker",
+            "points": 10
+          },
+          {
+            "label": "Market fit",
+            "points": 20
+          },
+          {
+            "label": "Expansion sourced",
+            "points": 10
+          },
+          {
+            "label": "Recency",
+            "points": 10
+          },
+          {
+            "label": "Data completeness",
+            "points": 8
+          }
+        ],
+        "draftable": true,
+        "ready": false,
+        "needsVerification": true
+      }
+    },
+    {
+      "id": "e13f1cad84",
+      "name": "GIVA",
+      "website": "",
+      "industry": "Jewellery D2C + retail",
+      "hq": "Bengaluru",
+      "fundingRound": "Undisclosed (round type not confirmed)",
+      "fundingAmount": "~$103M",
+      "fundingDate": "2026-11-03",
+      "fundingSourceUrl": "https://inc42.com/buzz/giva-raises-₹975-cr-led-by-multiples-pe-eyes-160-new-stores-in-fy27/",
+      "confirmationSourceUrl": "https://yourstory.com/2026/11/jewellery-brand-giva-raises-100-million-from-multiples-pe",
+      "leadInvestor": "Multiples PE",
+      "expansion": "Raised ~Rs 975 Cr (~$103M) led by Multiples; 160 new stores planned FY27; Rs 90 Cr debt from BlackSoil later in November",
+      "expansionHighlight": "160 new stores planned for FY27",
+      "expansionTags": [
+        "stores",
+        "manufacturing"
+      ],
+      "expansionSourceUrl": "https://inc42.com/buzz/giva-raises-₹975-cr-led-by-multiples-pe-eyes-160-new-stores-in-fy27/",
+      "marketFit": "in",
+      "founder": "Ishendra Agarwal (co-founder and CEO)",
+      "founderSourceUrl": "https://inc42.com/buzz/giva-raises-₹975-cr-led-by-multiples-pe-eyes-160-new-stores-in-fy27/",
+      "financeName": "NOT FOUND - verify on LinkedIn",
+      "financeRole": "",
+      "targetRole": "CFO / VP Finance",
+      "financeSourceUrl": "",
+      "linkedinUrl": "",
+      "whyNow": "160 new stores plus new manufacturing plus debt = spend control and reporting need",
+      "relevance": "",
+      "painPoints": "",
+      "strategy": "",
+      "channel": "LinkedIn",
+      "fundingHistory": "Series C ₹530 Cr led by Creaegis (per Inc42)",
+      "contactName": "",
+      "contactDesignation": "",
+      "researchStatus": "Needs verification",
+      "outreachStatus": "Drafted",
+      "lastContacted": "",
+      "followUpDate": "",
+      "notes": "Source CSV note: Audited 2026-12-11: Inc42 and YourStory fetched, both dated 2026-11-03. Round type (Series C/D etc.) not stated in sources. | Website not recorded: giva.co loads but its page text could not be matched to the company.",
+      "drafts": {
+        "firstEmail": "",
+        "liConnect": "Hi [Name], saw the Multiples-led round and the plan for 160 new stores in FY27. New stores plus new manufacturing usually mean finance gets many more vendors and approvals to track. Volopay helps finance teams control that spend before it becomes month-end cleanup. Happy to share how other fast-opening retail teams set it up?",
+        "liFollowup": "",
+        "followupEmail": "Hi [Name], following up in case my note got buried. Since the round, the question we hear most is \"who approved this spend?\" — not hard to fix before it becomes a month-end puzzle. If useful, I can send a one-page checklist for the first 90 days after a raise, no call needed."
+      },
+      "createdAt": "2026-12-11T06:14:27.565Z",
+      "updatedAt": "2026-12-11T06:22:31.859Z",
+      "source": "data/targets.csv",
+      "audit": {
+        "triggerStatus": "Verified",
+        "financeStatus": "Founder only",
+        "marketFit": "in",
+        "ageDays": 38,
+        "outdated": false,
+        "flags": [
+          {
+            "severity": "high",
+            "code": "no_finance",
+            "msg": "No CFO / finance head identified. Only a founder is known, and a founder is not treated as the CFO."
+          },
+          {
+            "severity": "low",
+            "code": "no_website",
+            "msg": "Website missing."
+          }
+        ],
+        "completeness": 74,
+        "missing": [
+          "Website",
+          "CFO / finance head",
+          "Finance role",
+          "LinkedIn URL",
+          "Volopay relevance"
+        ],
+        "score": 77,
+        "breakdown": [
+          {
+            "label": "Funding trigger",
+            "points": 30
+          },
+          {
+            "label": "Finance decision-maker",
+            "points": 5
+          },
+          {
+            "label": "Market fit",
+            "points": 20
+          },
+          {
+            "label": "Expansion sourced",
+            "points": 10
+          },
+          {
+            "label": "Recency",
+            "points": 5
+          },
+          {
+            "label": "Data completeness",
+            "points": 7
+          }
+        ],
+        "draftable": true,
+        "ready": false,
+        "needsVerification": true
+      }
+    },
+    {
+      "id": "abe9ba6348",
+      "name": "Boldfit",
+      "website": "https://www.boldfit.com/",
+      "industry": "Fitness / sportswear D2C",
+      "hq": "Bengaluru",
+      "fundingRound": "Series B",
+      "fundingAmount": "~$42M",
+      "fundingDate": "2026-10-12",
+      "fundingSourceUrl": "https://yourstory.com/2026/10/the-wealth-company-aif-invests-rs-400-crore-in-boldfit",
+      "confirmationSourceUrl": "https://dealroom.co/news/161713-india-s-boldfit-raises-41-8m-series-b-led-by-bharat-value-fund/",
+      "leadInvestor": "Bharat Value Fund (Bessemer participated)",
+      "expansion": "Raised ~Rs 400 Cr Series B led by Bharat Value Fund; retail expansion",
+      "expansionHighlight": "its retail expansion",
+      "expansionTags": [
+        "stores"
+      ],
+      "expansionSourceUrl": "https://inc42.com/buzz/d2c-brand-boldfit-raises-₹400-cr-from-bharat-value-fund-for-retail-expansion/",
+      "marketFit": "in",
+      "founder": "Pallav Bihani / Aasshna Guptaa",
+      "founderSourceUrl": "https://dealroom.co/news/161713-india-s-boldfit-raises-41-8m-series-b-led-by-bharat-value-fund/",
+      "financeName": "NOT FOUND - verify on LinkedIn",
+      "financeRole": "",
+      "targetRole": "CFO / Head of Finance",
+      "financeSourceUrl": "",
+      "linkedinUrl": "",
+      "whyNow": "Big round plus retail stores plus marketing spend across channels",
+      "relevance": "",
+      "painPoints": "",
+      "strategy": "",
+      "channel": "LinkedIn",
+      "fundingHistory": "₹110 Cr round with Bessemer Venture Partners participating (per Inc42)",
+      "contactName": "",
+      "contactDesignation": "",
+      "researchStatus": "Needs verification",
+      "outreachStatus": "Drafted",
+      "lastContacted": "",
+      "followUpDate": "",
+      "notes": "Source CSV note: Audited 2026-12-11: YourStory, Dealroom and Inc42 fetched, all dated 2026-10-12. No finance head found.",
+      "drafts": {
+        "firstEmail": "Subject: After the Series B — store spend and marketing cards\nHi [Name], congrats on the Series B. Moving into retail alongside heavy marketing spend means more people spending on more tools. Volopay lets finance issue cards with limits per person or campaign, route approvals, and sync to accounting. Would a 15-minute look be useful?",
+        "liConnect": "",
+        "liFollowup": "",
+        "followupEmail": "Hi [Name], following up in case my note got buried. Since the round, the question we hear most is \"who approved this spend?\" — not hard to fix before it becomes a month-end puzzle. If useful, I can send a one-page checklist for the first 90 days after a raise, no call needed."
+      },
+      "createdAt": "2026-12-11T06:14:27.565Z",
+      "updatedAt": "2026-12-11T06:22:33.414Z",
+      "source": "data/targets.csv",
+      "audit": {
+        "triggerStatus": "Verified",
+        "financeStatus": "Founder only",
+        "marketFit": "in",
+        "ageDays": 60,
+        "outdated": false,
+        "flags": [
+          {
+            "severity": "high",
+            "code": "no_finance",
+            "msg": "No CFO / finance head identified. Only a founder is known, and a founder is not treated as the CFO."
+          }
+        ],
+        "completeness": 79,
+        "missing": [
+          "CFO / finance head",
+          "Finance role",
+          "LinkedIn URL",
+          "Volopay relevance"
+        ],
+        "score": 78,
+        "breakdown": [
+          {
+            "label": "Funding trigger",
+            "points": 30
+          },
+          {
+            "label": "Finance decision-maker",
+            "points": 5
+          },
+          {
+            "label": "Market fit",
+            "points": 20
+          },
+          {
+            "label": "Expansion sourced",
+            "points": 10
+          },
+          {
+            "label": "Recency",
+            "points": 5
+          },
+          {
+            "label": "Data completeness",
+            "points": 8
+          }
+        ],
+        "draftable": true,
+        "ready": false,
+        "needsVerification": true
+      }
+    },
+    {
+      "id": "9d99815ec6",
+      "name": "Troovy",
+      "website": "",
+      "industry": "Healthy snacks",
+      "hq": "Gurugram",
+      "fundingRound": "Series B",
+      "fundingAmount": "~$10.5M",
+      "fundingDate": "2026-10-27",
+      "fundingSourceUrl": "https://yourstory.com/2026/10/healthy-snack-brand-troovy-raises-rs-100-cr-series-b-fireside-ventures",
+      "confirmationSourceUrl": "https://india.entrepreneur.com/business-news/troovy-raises-rs-100-crore-in-series-b-round-led-by-fireside-ventures",
+      "leadInvestor": "Fireside Ventures",
+      "expansion": "Raised Rs 100 Cr Series B led by Fireside Ventures; R&D + manufacturing + offline and quick-commerce distribution",
+      "expansionHighlight": "manufacturing, quick commerce and offline distribution all scaling",
+      "expansionTags": [
+        "offline",
+        "quick-commerce",
+        "manufacturing"
+      ],
+      "expansionSourceUrl": "https://inc42.com/buzz/healthy-snacking-brand-troovy-bags-₹100-cr-to-expand-offline-presence-enter-new-categories/",
+      "marketFit": "in",
+      "founder": "Mansi Baranwal / Aditya Mukherjee",
+      "founderSourceUrl": "https://india.entrepreneur.com/business-news/troovy-raises-rs-100-crore-in-series-b-round-led-by-fireside-ventures",
+      "financeName": "NOT FOUND - verify on LinkedIn",
+      "financeRole": "",
+      "targetRole": "Finance head",
+      "financeSourceUrl": "",
+      "linkedinUrl": "",
+      "whyNow": "Quick-commerce and offline distribution scaling = many vendors and trade spend",
+      "relevance": "",
+      "painPoints": "",
+      "strategy": "",
+      "channel": "LinkedIn",
+      "fundingHistory": "Series A led by Fireside Ventures and Sharrp Ventures (per Entrackr)",
+      "contactName": "",
+      "contactDesignation": "",
+      "researchStatus": "Needs verification",
+      "outreachStatus": "Drafted",
+      "lastContacted": "",
+      "followUpDate": "",
+      "notes": "Source CSV note: Audited 2026-12-11: YourStory, Entrepreneur India and Inc42 fetched, all dated 2026-10-27. No finance head found.",
+      "drafts": {
+        "firstEmail": "",
+        "liConnect": "Hi [Name], congrats on the Series B with Fireside. With manufacturing, quick commerce and offline distribution all scaling, vendor payments and approvals multiply quickly. Volopay helps finance keep vendor payments and spend approvals in one place. Open to a short chat?",
+        "liFollowup": "",
+        "followupEmail": "Hi [Name], following up in case my note got buried. Since the round, the question we hear most is \"who approved this spend?\" — not hard to fix before it becomes a month-end puzzle. If useful, I can send a one-page checklist for the first 90 days after a raise, no call needed."
+      },
+      "createdAt": "2026-12-11T06:14:27.565Z",
+      "updatedAt": "2026-12-11T06:22:34.128Z",
+      "source": "data/targets.csv",
+      "audit": {
+        "triggerStatus": "Verified",
+        "financeStatus": "Founder only",
+        "marketFit": "in",
+        "ageDays": 45,
+        "outdated": false,
+        "flags": [
+          {
+            "severity": "high",
+            "code": "no_finance",
+            "msg": "No CFO / finance head identified. Only a founder is known, and a founder is not treated as the CFO."
+          },
+          {
+            "severity": "low",
+            "code": "no_website",
+            "msg": "Website missing."
+          }
+        ],
+        "completeness": 74,
+        "missing": [
+          "Website",
+          "CFO / finance head",
+          "Finance role",
+          "LinkedIn URL",
+          "Volopay relevance"
+        ],
+        "score": 77,
+        "breakdown": [
+          {
+            "label": "Funding trigger",
+            "points": 30
+          },
+          {
+            "label": "Finance decision-maker",
+            "points": 5
+          },
+          {
+            "label": "Market fit",
+            "points": 20
+          },
+          {
+            "label": "Expansion sourced",
+            "points": 10
+          },
+          {
+            "label": "Recency",
+            "points": 5
+          },
+          {
+            "label": "Data completeness",
+            "points": 7
+          }
+        ],
+        "draftable": true,
+        "ready": false,
+        "needsVerification": true
+      }
+    },
+    {
+      "id": "60cfb667c0",
+      "name": "Theater",
+      "website": "",
+      "industry": "Fashion D2C (footwear/bags/perfume)",
+      "hq": "Mumbai",
+      "fundingRound": "Series A",
+      "fundingAmount": "Rs 75 Cr",
+      "fundingDate": "2026-09-10",
+      "fundingSourceUrl": "https://yourstory.com/2026/09/fashion-brand-theater-raises-rs-75-cr-in-series-a-led-by-niveshaay",
+      "confirmationSourceUrl": "https://entrackr.com/snippets/niveshaay-leads-rs-75-cr-series-a-round-in-fashion-brand-theater-12515108",
+      "leadInvestor": "Niveshaay (Physis Capital new; Prath existing)",
+      "expansion": "Rs 75 Cr Series A led by Niveshaay; post-money ~Rs 410 Cr; offline expansion in Tier 1/2 cities",
+      "expansionHighlight": "offline expansion across Tier 1 and Tier 2 cities",
+      "expansionTags": [
+        "offline",
+        "stores"
+      ],
+      "expansionSourceUrl": "https://inc42.com/buzz/d2c-fashion-startup-bags-%E2%82%B975-cr-to-expand-offline/",
+      "marketFit": "in",
+      "founder": "Sarthak Aggarwal, Vikram Jain, Karan Jain, Shruti Aggarwal",
+      "founderSourceUrl": "https://inc42.com/buzz/d2c-fashion-startup-bags-₹75-cr-to-expand-offline/",
+      "financeName": "NOT FOUND - verify on LinkedIn",
+      "financeRole": "",
+      "targetRole": "Finance head",
+      "financeSourceUrl": "",
+      "linkedinUrl": "",
+      "whyNow": "New offline stores = site spend and vendors",
+      "relevance": "",
+      "painPoints": "",
+      "strategy": "",
+      "channel": "LinkedIn",
+      "fundingHistory": "Pre-Series A $1.5M led by Prath Ventures (per Inc42)",
+      "contactName": "",
+      "contactDesignation": "",
+      "researchStatus": "Needs verification",
+      "outreachStatus": "Not started",
+      "lastContacted": "",
+      "followUpDate": "",
+      "notes": "Source CSV note: Audited 2026-12-11: YourStory, Entrackr and Inc42 fetched, all dated 2026-09-10. Outside the default 60-day window. An early Entrackr exclusive said Rs 56.25 Cr.",
+      "drafts": {
+        "firstEmail": "",
+        "liConnect": "",
+        "liFollowup": "",
+        "followupEmail": ""
+      },
+      "createdAt": "2026-12-11T06:14:27.565Z",
+      "updatedAt": "2026-12-11T06:22:35.566Z",
+      "source": "data/targets.csv",
+      "audit": {
+        "triggerStatus": "Verified",
+        "financeStatus": "Founder only",
+        "marketFit": "in",
+        "ageDays": 92,
+        "outdated": true,
+        "flags": [
+          {
+            "severity": "high",
+            "code": "outdated",
+            "msg": "Funding announcement (2026-09-10) is before the configured start date (2026-10-12)."
+          },
+          {
+            "severity": "high",
+            "code": "no_finance",
+            "msg": "No CFO / finance head identified. Only a founder is known, and a founder is not treated as the CFO."
+          },
+          {
+            "severity": "low",
+            "code": "no_website",
+            "msg": "Website missing."
+          }
+        ],
+        "completeness": 74,
+        "missing": [
+          "Website",
+          "CFO / finance head",
+          "Finance role",
+          "LinkedIn URL",
+          "Volopay relevance"
+        ],
+        "score": 62,
+        "breakdown": [
+          {
+            "label": "Funding trigger",
+            "points": 30
+          },
+          {
+            "label": "Finance decision-maker",
+            "points": 5
+          },
+          {
+            "label": "Market fit",
+            "points": 20
+          },
+          {
+            "label": "Expansion sourced",
+            "points": 10
+          },
+          {
+            "label": "Recency",
+            "points": 0
+          },
+          {
+            "label": "Data completeness",
+            "points": 7
+          }
+        ],
+        "draftable": false,
+        "ready": false,
+        "needsVerification": true
+      }
+    },
+    {
+      "id": "019ccef583",
+      "name": "The Croffle Guys",
+      "website": "https://www.thecroffleguys.com/",
+      "industry": "QSR (Mumbai)",
+      "hq": "Mumbai",
+      "fundingRound": "Undisclosed (round type not confirmed)",
+      "fundingAmount": "Rs 14 Cr",
+      "fundingDate": "2026-11-03",
+      "fundingSourceUrl": "https://yourstory.com/2026/11/startup-news-updates-daily-roundup-november-3-2026",
+      "confirmationSourceUrl": "https://www.indianstartuptimes.com/news/the-croffle-guys-raises-rs-14-crore-led-by-v3-ventures-at-rs-100-crore-valuation/",
+      "leadInvestor": "V3 Ventures",
+      "expansion": "Raised Rs 14 Cr led by V3 Ventures with Verlinvest backing; plans 40+ outlets mainly in Mumbai and Delhi",
+      "expansionHighlight": "plans to add more than 40 outlets, mainly in Mumbai and Delhi",
+      "expansionTags": [
+        "outlets"
+      ],
+      "expansionSourceUrl": "https://www.localsamosa.com/news/the-croffle-guys-raises-funding-12779102",
+      "marketFit": "in",
+      "founder": "Rahul Vohra, Annanya Agarwal, Amay Thakkar, Veer Pinto",
+      "founderSourceUrl": "https://www.indianstartuptimes.com/news/the-croffle-guys-raises-rs-14-crore-led-by-v3-ventures-at-rs-100-crore-valuation/",
+      "financeName": "NOT FOUND - verify on LinkedIn",
+      "financeRole": "",
+      "targetRole": "Founder / finance lead",
+      "financeSourceUrl": "",
+      "linkedinUrl": "",
+      "whyNow": "Eight outlets today, 40+ planned = new outlet spend",
+      "relevance": "",
+      "painPoints": "",
+      "strategy": "",
+      "channel": "LinkedIn",
+      "fundingHistory": "Shark Tank India deal of ₹2.5 Cr at a ₹50 Cr valuation (per Indian Startup Times)",
+      "contactName": "",
+      "contactDesignation": "",
+      "researchStatus": "Needs verification",
+      "outreachStatus": "Not started",
+      "lastContacted": "",
+      "followUpDate": "",
+      "notes": "Source CSV note: Audited 2026-12-11: YourStory roundup, Indian Startup Times and Local Samosa fetched, all dated 2026-11-03, all confirm the round and the 40-outlet plan. Founders named in one search result only, not recorded.",
+      "drafts": {
+        "firstEmail": "",
+        "liConnect": "",
+        "liFollowup": "",
+        "followupEmail": ""
+      },
+      "createdAt": "2026-12-11T06:14:27.565Z",
+      "updatedAt": "2026-12-11T06:22:36.690Z",
+      "source": "data/targets.csv",
+      "audit": {
+        "triggerStatus": "Verified",
+        "financeStatus": "Founder only",
+        "marketFit": "in",
+        "ageDays": 38,
+        "outdated": false,
+        "flags": [
+          {
+            "severity": "high",
+            "code": "no_finance",
+            "msg": "No CFO / finance head identified. Only a founder is known, and a founder is not treated as the CFO."
+          }
+        ],
+        "completeness": 79,
+        "missing": [
+          "CFO / finance head",
+          "Finance role",
+          "LinkedIn URL",
+          "Volopay relevance"
+        ],
+        "score": 78,
+        "breakdown": [
+          {
+            "label": "Funding trigger",
+            "points": 30
+          },
+          {
+            "label": "Finance decision-maker",
+            "points": 5
+          },
+          {
+            "label": "Market fit",
+            "points": 20
+          },
+          {
+            "label": "Expansion sourced",
+            "points": 10
+          },
+          {
+            "label": "Recency",
+            "points": 5
+          },
+          {
+            "label": "Data completeness",
+            "points": 8
+          }
+        ],
+        "draftable": true,
+        "ready": false,
+        "needsVerification": true
+      }
+    },
+    {
+      "id": "31dea4b8bc",
+      "name": "Basil",
+      "website": "https://yourbasil.com/",
+      "industry": "Kids essentials / lunchbox D2C",
+      "hq": "Bengaluru",
+      "fundingRound": "Series A",
+      "fundingAmount": "Rs 60 Cr",
+      "fundingDate": "2026-12-09",
+      "fundingSourceUrl": "https://inc42.com/buzz/d2c-lunchbox-brand-basil-raises-%E2%82%B960-cr-to-expand-into-new-categories/",
+      "confirmationSourceUrl": "https://www.bwdisrupt.com/article/basil-bags-rs-60-cr-in-series-a-round-from-vertex-ventures-existing-investor-637361",
+      "leadInvestor": "Vertex Ventures SEA & India (Prime Venture Partners existing)",
+      "expansion": "Raised Rs 60 Cr Series A led by Vertex Ventures SEA & India; strengthening D2C, marketplaces, quick commerce and offline",
+      "expansionHighlight": "its push across quick commerce and offline channels",
+      "expansionTags": [
+        "quick-commerce",
+        "offline"
+      ],
+      "expansionSourceUrl": "https://inc42.com/buzz/d2c-lunchbox-brand-basil-raises-%E2%82%B960-cr-to-expand-into-new-categories/",
+      "marketFit": "in",
+      "founder": "Harini Rajagopalan / Mahesh Muraleedharan",
+      "founderSourceUrl": "https://entrackr.com/snippets/d2c-brand-basil-raises-2-mn-in-pre-series-a-led-by-prime-venture-partners-11149862",
+      "financeName": "NOT FOUND - verify on LinkedIn",
+      "financeRole": "",
+      "targetRole": "Founder / finance lead",
+      "financeSourceUrl": "",
+      "linkedinUrl": "",
+      "whyNow": "Fresh Series A and a push into quick commerce and offline",
+      "relevance": "",
+      "painPoints": "",
+      "strategy": "",
+      "channel": "LinkedIn",
+      "fundingHistory": "Pre-Series A led by Prime Venture Partners, Feb 2026 (per Entrackr)",
+      "contactName": "",
+      "contactDesignation": "",
+      "researchStatus": "Needs verification",
+      "outreachStatus": "Not started",
+      "lastContacted": "",
+      "followUpDate": "",
+      "notes": "Source CSV note: Audited 2026-12-11: earlier flagged single-source. Inc42 (2026-12-09), BW Disrupt and StartupTalky now confirm the round. Founders named in a Feb 2026 Entrackr article. | Online-first brand; quick commerce and offline are named as channels to strengthen, not a store roll-out.",
+      "drafts": {
+        "firstEmail": "",
+        "liConnect": "",
+        "liFollowup": "",
+        "followupEmail": ""
+      },
+      "createdAt": "2026-12-11T06:14:27.565Z",
+      "updatedAt": "2026-12-11T06:22:37.839Z",
+      "source": "data/targets.csv",
+      "audit": {
+        "triggerStatus": "Verified",
+        "financeStatus": "Founder only",
+        "marketFit": "in",
+        "ageDays": 2,
+        "outdated": false,
+        "flags": [
+          {
+            "severity": "high",
+            "code": "no_finance",
+            "msg": "No CFO / finance head identified. Only a founder is known, and a founder is not treated as the CFO."
+          }
+        ],
+        "completeness": 79,
+        "missing": [
+          "CFO / finance head",
+          "Finance role",
+          "LinkedIn URL",
+          "Volopay relevance"
+        ],
+        "score": 83,
+        "breakdown": [
+          {
+            "label": "Funding trigger",
+            "points": 30
+          },
+          {
+            "label": "Finance decision-maker",
+            "points": 5
+          },
+          {
+            "label": "Market fit",
+            "points": 20
+          },
+          {
+            "label": "Expansion sourced",
+            "points": 10
+          },
+          {
+            "label": "Recency",
+            "points": 10
+          },
+          {
+            "label": "Data completeness",
+            "points": 8
+          }
+        ],
+        "draftable": true,
+        "ready": false,
+        "needsVerification": true
+      }
+    },
+    {
+      "id": "35eb502216",
+      "name": "Comet",
+      "website": "https://www.wearcomet.com/",
+      "industry": "Sneakers D2C",
+      "hq": "",
+      "fundingRound": "Series B",
+      "fundingAmount": "~$10.5M",
+      "fundingDate": "2026-09-04",
+      "fundingSourceUrl": "https://yourstory.com/2026/09/sneaker-brand-comet-rs-100-cr-series-b-led-by-verlinvest",
+      "confirmationSourceUrl": "https://india.entrepreneur.com/business-news/comet-raises-inr-100-cr-in-series-b-round-led-by-verlinvest",
+      "leadInvestor": "Verlinvest (Elevation, Nexus existing)",
+      "expansion": "Raised Rs 100 Cr Series B led by Verlinvest; funds retail expansion",
+      "expansionHighlight": "its retail expansion",
+      "expansionTags": [
+        "stores",
+        "offline"
+      ],
+      "expansionSourceUrl": "https://inc42.com/buzz/d2c-sneaker-brand-comet-raises-%e2%82%b9100-cr-to-expand-offline-presence/",
+      "marketFit": "in",
+      "founder": "Utkarsh Gupta, Dishant Daryani",
+      "founderSourceUrl": "https://india.entrepreneur.com/business-news/comet-raises-inr-100-cr-in-series-b-round-led-by-verlinvest",
+      "financeName": "NOT FOUND - verify on LinkedIn",
+      "financeRole": "",
+      "targetRole": "Finance head",
+      "financeSourceUrl": "",
+      "linkedinUrl": "",
+      "whyNow": "Retail store expansion",
+      "relevance": "",
+      "painPoints": "",
+      "strategy": "",
+      "channel": "LinkedIn",
+      "fundingHistory": "Series A ₹42.3 Cr led by Elevation Capital, 2024 (per Entrepreneur India)",
+      "contactName": "",
+      "contactDesignation": "",
+      "researchStatus": "Needs verification",
+      "outreachStatus": "Not started",
+      "lastContacted": "",
+      "followUpDate": "",
+      "notes": "Source CSV note: Added 2026-12-11. YourStory, Entrepreneur India and Inc42 fetched, all dated 2026-09-04. Outside the default 60-day window. A regulatory filing reportedly showed Rs 98.75 Cr.",
+      "drafts": {
+        "firstEmail": "",
+        "liConnect": "",
+        "liFollowup": "",
+        "followupEmail": ""
+      },
+      "createdAt": "2026-12-11T06:14:27.565Z",
+      "updatedAt": "2026-12-11T06:22:39.376Z",
+      "source": "data/targets.csv",
+      "audit": {
+        "triggerStatus": "Verified",
+        "financeStatus": "Founder only",
+        "marketFit": "in",
+        "ageDays": 98,
+        "outdated": true,
+        "flags": [
+          {
+            "severity": "high",
+            "code": "outdated",
+            "msg": "Funding announcement (2026-09-04) is before the configured start date (2026-10-12)."
+          },
+          {
+            "severity": "high",
+            "code": "no_finance",
+            "msg": "No CFO / finance head identified. Only a founder is known, and a founder is not treated as the CFO."
+          },
+          {
+            "severity": "low",
+            "code": "no_hq",
+            "msg": "Headquarters missing."
+          }
+        ],
+        "completeness": 74,
+        "missing": [
+          "Headquarters",
+          "CFO / finance head",
+          "Finance role",
+          "LinkedIn URL",
+          "Volopay relevance"
+        ],
+        "score": 62,
+        "breakdown": [
+          {
+            "label": "Funding trigger",
+            "points": 30
+          },
+          {
+            "label": "Finance decision-maker",
+            "points": 5
+          },
+          {
+            "label": "Market fit",
+            "points": 20
+          },
+          {
+            "label": "Expansion sourced",
+            "points": 10
+          },
+          {
+            "label": "Recency",
+            "points": 0
+          },
+          {
+            "label": "Data completeness",
+            "points": 7
+          }
+        ],
+        "draftable": false,
+        "ready": false,
+        "needsVerification": true
+      }
+    },
+    {
+      "id": "d0d385ffea",
+      "name": "Snitch",
+      "website": "https://www.snitch.com",
+      "industry": "Men’s fashion D2C",
+      "hq": "Bengaluru",
+      "fundingRound": "Series B",
+      "fundingAmount": "Up to $40M (reports vary: ~₹279 Cr to ₹338 Cr)",
+      "fundingDate": "2025-06-02",
+      "fundingSourceUrl": "https://entrackr.com/snippets/snitch-raises-40-mn-in-series-b-round-to-enter-quick-commerce-9327509",
+      "confirmationSourceUrl": "https://india.entrepreneur.com/news-and-trends/snitch-raises-up-to-usd-40-mn-in-series-b-led-by-360-one/492568",
+      "leadInvestor": "360 ONE Asset",
+      "expansion": "Grow offline stores from 55+ to over 100 by end of 2025 and enter quick commerce",
+      "expansionHighlight": "stores from 55+ to 100+ and quick commerce",
+      "expansionTags": [
+        "stores",
+        "quick commerce"
+      ],
+      "expansionSourceUrl": "https://inc42.com/buzz/d2c-apparel-brand-snitch-to-raise-inr-280-cr-from-360-asset-management-fund-others/",
+      "marketFit": "in",
+      "founder": "Siddharth Dungarwal (founder and CEO)",
+      "founderSourceUrl": "https://india.entrepreneur.com/news-and-trends/snitch-raises-up-to-usd-40-mn-in-series-b-led-by-360-one/492568",
+      "financeName": "NOT FOUND - verify on LinkedIn",
+      "financeRole": "",
+      "targetRole": "",
+      "financeSourceUrl": "",
+      "linkedinUrl": "",
+      "whyNow": "",
+      "relevance": "",
+      "painPoints": "",
+      "strategy": "",
+      "channel": "LinkedIn",
+      "fundingHistory": "",
+      "contactName": "",
+      "contactDesignation": "",
+      "researchStatus": "Needs verification",
+      "outreachStatus": "Not started",
+      "lastContacted": "",
+      "followUpDate": "",
+      "notes": "Added by request. Latest round found is from June 2025, so it is outside the date window. No finance leader is publicly named.",
+      "drafts": {
+        "firstEmail": "",
+        "liConnect": "",
+        "liFollowup": "",
+        "followupEmail": ""
+      },
+      "createdAt": "2026-12-11T06:29:43.072Z",
+      "updatedAt": "2026-12-11T06:29:43.072Z",
+      "source": "manual",
+      "audit": {
+        "triggerStatus": "Verified",
+        "financeStatus": "Founder only",
+        "marketFit": "in",
+        "ageDays": 557,
+        "outdated": true,
+        "flags": [
+          {
+            "severity": "high",
+            "code": "outdated",
+            "msg": "Funding announcement (2025-06-02) is before the configured start date (2026-10-12)."
+          },
+          {
+            "severity": "high",
+            "code": "no_finance",
+            "msg": "No CFO / finance head identified. Only a founder is known, and a founder is not treated as the CFO."
+          }
+        ],
+        "completeness": 74,
+        "missing": [
+          "CFO / finance head",
+          "Finance role",
+          "LinkedIn URL",
+          "Why now",
+          "Volopay relevance"
+        ],
+        "score": 62,
+        "breakdown": [
+          {
+            "label": "Funding trigger",
+            "points": 30
+          },
+          {
+            "label": "Finance decision-maker",
+            "points": 5
+          },
+          {
+            "label": "Market fit",
+            "points": 20
+          },
+          {
+            "label": "Expansion sourced",
+            "points": 10
+          },
+          {
+            "label": "Recency",
+            "points": 0
+          },
+          {
+            "label": "Data completeness",
+            "points": 7
+          }
+        ],
+        "draftable": false,
+        "ready": false,
+        "needsVerification": true
+      }
+    },
+    {
+      "id": "32d5cf651d",
+      "name": "Bonkers Corner",
+      "website": "https://www.bonkerscorner.com",
+      "industry": "Streetwear D2C",
+      "hq": "Mumbai",
+      "fundingRound": "Series A",
+      "fundingAmount": "₹95 Cr (Inc42 update says $15M; sources differ)",
+      "fundingDate": "2026-03-06",
+      "fundingSourceUrl": "https://entrackr.com/news/d2c-brand-bonkers-corner-raises-105-mn-at-48-mn-valuation-11179893",
+      "confirmationSourceUrl": "https://www.indianretailer.com/news/funding-alert-d2c-streetwear-brand-bonkers-corner-secures-rs-95-cr-series-funding",
+      "leadInvestor": "India SME Investment Fund",
+      "expansion": "Funds to expand its offline retail footprint (about 23 stores per Inc42)",
+      "expansionHighlight": "its offline retail footprint",
+      "expansionTags": [
+        "stores"
+      ],
+      "expansionSourceUrl": "https://entrackr.com/news/d2c-brand-bonkers-corner-raises-105-mn-at-48-mn-valuation-11179893",
+      "marketFit": "in",
+      "founder": "Shubham Gupta (sources differ on who is the founder)",
+      "founderSourceUrl": "",
+      "financeName": "NOT FOUND - verify on LinkedIn",
+      "financeRole": "",
+      "targetRole": "",
+      "financeSourceUrl": "",
+      "linkedinUrl": "",
+      "whyNow": "",
+      "relevance": "",
+      "painPoints": "",
+      "strategy": "",
+      "channel": "LinkedIn",
+      "fundingHistory": "",
+      "contactName": "",
+      "contactDesignation": "",
+      "researchStatus": "Needs verification",
+      "outreachStatus": "Not started",
+      "lastContacted": "",
+      "followUpDate": "",
+      "notes": "Added by request. Round is from March 2026, outside the date window. Quick commerce was not mentioned in the fetched articles. No finance leader is publicly named.",
+      "drafts": {
+        "firstEmail": "",
+        "liConnect": "",
+        "liFollowup": "",
+        "followupEmail": ""
+      },
+      "createdAt": "2026-12-11T06:29:43.837Z",
+      "updatedAt": "2026-12-11T06:29:43.837Z",
+      "source": "manual",
+      "audit": {
+        "triggerStatus": "Verified",
+        "financeStatus": "Founder only",
+        "marketFit": "in",
+        "ageDays": 280,
+        "outdated": true,
+        "flags": [
+          {
+            "severity": "high",
+            "code": "outdated",
+            "msg": "Funding announcement (2026-03-06) is before the configured start date (2026-10-12)."
+          },
+          {
+            "severity": "high",
+            "code": "no_finance",
+            "msg": "No CFO / finance head identified. Only a founder is known, and a founder is not treated as the CFO."
+          }
+        ],
+        "completeness": 74,
+        "missing": [
+          "CFO / finance head",
+          "Finance role",
+          "LinkedIn URL",
+          "Why now",
+          "Volopay relevance"
+        ],
+        "score": 62,
+        "breakdown": [
+          {
+            "label": "Funding trigger",
+            "points": 30
+          },
+          {
+            "label": "Finance decision-maker",
+            "points": 5
+          },
+          {
+            "label": "Market fit",
+            "points": 20
+          },
+          {
+            "label": "Expansion sourced",
+            "points": 10
+          },
+          {
+            "label": "Recency",
+            "points": 0
+          },
+          {
+            "label": "Data completeness",
+            "points": 7
+          }
+        ],
+        "draftable": false,
+        "ready": false,
+        "needsVerification": true
+      }
+    },
+    {
+      "id": "e6f6374bcf",
+      "name": "Fae Beauty",
+      "website": "",
+      "industry": "Beauty and makeup D2C",
+      "hq": "Mumbai",
+      "fundingRound": "Pre-Series A",
+      "fundingAmount": "₹17 Cr (~$2M)",
+      "fundingDate": "2025-11-24",
+      "fundingSourceUrl": "https://entrackr.com/snippets/fae-beauty-raises-2-mn-led-by-spring-marketing-capital-10806635",
+      "confirmationSourceUrl": "https://www.outlookbusiness.com/news/d2c-brand-fae-beauty-raises-inr-17-cr-for-omnichannel-expansion",
+      "leadInvestor": "Spring Marketing Capital",
+      "expansion": "Expanding across online marketplaces, quick commerce and offline retail",
+      "expansionHighlight": "quick commerce and offline retail",
+      "expansionTags": [
+        "quick commerce",
+        "offline retail"
+      ],
+      "expansionSourceUrl": "https://www.outlookbusiness.com/news/d2c-brand-fae-beauty-raises-inr-17-cr-for-omnichannel-expansion",
+      "marketFit": "in",
+      "founder": "Karishma Kewalramani (founder and CEO)",
+      "founderSourceUrl": "https://www.outlookbusiness.com/news/d2c-brand-fae-beauty-raises-inr-17-cr-for-omnichannel-expansion",
+      "financeName": "NOT FOUND - verify on LinkedIn",
+      "financeRole": "",
+      "targetRole": "",
+      "financeSourceUrl": "",
+      "linkedinUrl": "",
+      "whyNow": "",
+      "relevance": "",
+      "painPoints": "",
+      "strategy": "",
+      "channel": "LinkedIn",
+      "fundingHistory": "",
+      "contactName": "",
+      "contactDesignation": "",
+      "researchStatus": "Needs verification",
+      "outreachStatus": "Not started",
+      "lastContacted": "",
+      "followUpDate": "",
+      "notes": "Added by request. Round is from November 2025, outside the date window. Official website not verified. No finance leader is publicly named.",
+      "drafts": {
+        "firstEmail": "",
+        "liConnect": "",
+        "liFollowup": "",
+        "followupEmail": ""
+      },
+      "createdAt": "2026-12-11T06:29:44.556Z",
+      "updatedAt": "2026-12-11T06:29:44.556Z",
+      "source": "manual",
+      "audit": {
+        "triggerStatus": "Verified",
+        "financeStatus": "Founder only",
+        "marketFit": "in",
+        "ageDays": 382,
+        "outdated": true,
+        "flags": [
+          {
+            "severity": "high",
+            "code": "outdated",
+            "msg": "Funding announcement (2025-11-24) is before the configured start date (2026-10-12)."
+          },
+          {
+            "severity": "high",
+            "code": "no_finance",
+            "msg": "No CFO / finance head identified. Only a founder is known, and a founder is not treated as the CFO."
+          },
+          {
+            "severity": "low",
+            "code": "no_website",
+            "msg": "Website missing."
+          }
+        ],
+        "completeness": 68,
+        "missing": [
+          "Website",
+          "CFO / finance head",
+          "Finance role",
+          "LinkedIn URL",
+          "Why now",
+          "Volopay relevance"
+        ],
+        "score": 62,
+        "breakdown": [
+          {
+            "label": "Funding trigger",
+            "points": 30
+          },
+          {
+            "label": "Finance decision-maker",
+            "points": 5
+          },
+          {
+            "label": "Market fit",
+            "points": 20
+          },
+          {
+            "label": "Expansion sourced",
+            "points": 10
+          },
+          {
+            "label": "Recency",
+            "points": 0
+          },
+          {
+            "label": "Data completeness",
+            "points": 7
+          }
+        ],
+        "draftable": false,
+        "ready": false,
+        "needsVerification": true
+      }
+    }
+  ]
+}
