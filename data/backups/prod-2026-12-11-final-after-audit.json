@@ -1,6 +1,6 @@
 {
-  "takenAt": "2026-12-11T08:00:50.309Z",
-  "note": "Live data after outreach rewrite 2026-12-11",
+  "takenAt": "2026-12-11T08:02:53.129Z",
+  "note": "Final live data, 2026-12-11 (password still off)",
   "config": {
     "marketName": "Indian consumer, hospitality and F&B brands growing across many locations",
     "description": "Consumer brands, hostels, hotels and restaurant or dessert chains in India that run many locations (stores, outlets, properties) and are expanding, so spend spreads across more people, vendors and sites.",
@@ -48,6 +48,13 @@
       "Separate verified facts from hypotheses and label hypotheses."
     ]
   },
+  "objections": [
+    {
+      "id": "tally",
+      "title": "We already use bank cards and Tally. We are fine.",
+      "reply": "Fair enough, and I would not ask you to replace either. Tally stays your books, and your cards stay a way to pay. What Volopay adds is the step before the entry: a limit and an approval on a card or vendor payment, the receipt and the person captured at the time, employee reimbursements, and then synced entries to your accounting software (Tally is on the integrations list on Volopay's site). If your team already closes the month without chasing receipts or asking who approved something, you may not need it. If more outlets or more people are starting to make that harder, a 15-minute look at one real spend flow would show you quickly. Would that be useful, or should I check back in a few months?"
+    }
+  ],
   "companies": [
     {
       "id": "344b68369b",
