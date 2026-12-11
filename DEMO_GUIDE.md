@@ -1,6 +1,6 @@
 # Two-minute product walkthrough
 
-Open the live app on **Dashboard**. It asks for the shared password. (Local run: `npm start`.)
+Open the live app (https://volopay-yc-assignment.vercel.app) on **Dashboard**. Note: as of 2026-12-11 its password is switched off, so it is publicly readable and editable; do not describe it as secure. (Local run: `npm start`. Code: https://github.com/harshi-codes/volopay-yc-assignment)
 
 ## 0:00 – Dashboard (25s)
 "This tracks two kinds of prospect: recently funded Indian consumer brands, and hospitality or food businesses that run many locations. Every number is computed from stored research, not typed in. Seven companies are qualified, seven are candidates, four are on a watchlist because they have no recent trigger. Five are priority targets. Zero are ready to send, because no finance contact is confirmed in the tool yet. I would rather show that honestly."

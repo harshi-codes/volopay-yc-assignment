@@ -1,5 +1,8 @@
 # Production audit (2026-12-11)
 
+## Current access status (2026-12-11)
+The live app is currently deployed with password protection switched off (`PUBLIC_ACCESS=1`). Access control is therefore not verified as enforced in production. Everything below about password checks describes tests of the code, not the current live setting.
+
 Scope: research quality, application behaviour, production architecture for Vercel, tests, docs. Nothing was deployed. No accounts or paid services were created.
 
 ## 1. Research audit

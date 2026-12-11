@@ -5,7 +5,13 @@ A research, verification and outreach-drafting tool for the Volopay Growth Inter
 **Market:** Indian consumer brands (D2C and omnichannel) that just raised a round and are expanding through stores, outlets or quick commerce.
 **Hypothesis:** as these brands expand, employee spend, marketing spend and vendor payments get harder for a small finance team to control. Volopay helps finance see and approve that spend.
 
-Status: runs locally; prepared for Vercel but **not yet deployed**. See [PRODUCTION_AUDIT.md](PRODUCTION_AUDIT.md) for what was tested and what is still open.
+## Links
+- Live app: https://volopay-yc-assignment.vercel.app
+- GitHub: https://github.com/harshi-codes/volopay-yc-assignment
+
+**Access control: NOT verified as secure.** As of 2026-12-11 the live app is deployed with its password switched off (`PUBLIC_ACCESS=1`), so anyone with the link can read and edit it. Password protection exists in the code and was tested locally and in an earlier deployment, but it is not currently enforced in production and has not been re-verified. Do not treat the live app as secure until `PUBLIC_ACCESS` is removed in Vercel and a login prompt is confirmed.
+
+Status: deployed on Vercel with an Upstash Redis database. See [PRODUCTION_AUDIT.md](PRODUCTION_AUDIT.md) for what was tested and what is still open.
 
 ## Local setup
 
@@ -14,7 +20,7 @@ Requires Node 20+ (tested on Node 23). No dependencies to install.
 ```bash
 cd varun
 npm start        # http://localhost:3000
-npm test         # 26 automated tests
+npm test         # 30 automated tests
 ```
 
 Locally, data lives in `data/db.json`, created on first run from `data/targets.csv` and `OUTREACH.md`. No password is needed locally unless you set `APP_PASSWORD`.
@@ -99,7 +105,7 @@ Rehearse production mode offline with no accounts:
 
 ```bash
 node test/helpers/run-mock-upstash.js              # prints a URL; leave it running
-NODE_ENV=production APP_PASSWORD=demo UPSTASH_REDIS_REST_URL=<url> UPSTASH_REDIS_REST_TOKEN=local-test-token node lib/http.js
+NODE_ENV=production APP_PASSWORD=<choose-a-password> UPSTASH_REDIS_REST_URL=<url> UPSTASH_REDIS_REST_TOKEN=<token> node lib/http.js
 ```
 
 ## Rerun the research next month (no code edits)
@@ -138,3 +144,21 @@ Discovery → **Add company**. Only the name is required. To reach "Verified", g
 - Outreach: each priority company has four drafts (LinkedIn note under 200 characters, LinkedIn follow-up, first email, day-5 follow-up). `OUTREACH.md` mirrors what is saved in the app, and the seed reads it. Nothing is sent by the tool.
 - `PUBLIC_ACCESS=1` turns the password off. Remove that Vercel variable and redeploy to enforce `APP_PASSWORD`.
 - Contacts are partially verified: see the company notes in the app and `OUTREACH.md`.
+
+## Re-running the research and outreach build
+
+1. **Start the app** (`npm start`) or open the live app. Go to **Research Engine**.
+2. **Set the market, stages and date window**, then copy the generated research prompt. The prompt template is `prompts/research.template.md`; a saved example output is `prompts/research.md`. Its key rules: every row needs a source URL and date, a second source on a different website for "verified", never invent a finance person (write "NOT FOUND - verify on LinkedIn"), and a founder is not a CFO.
+3. **Paste the prompt into Claude** (with web search on) and ask for the CSV format shown in `data/targets.csv`.
+4. **Import the CSV** in Company Discovery (Import research). Existing records are merged, not overwritten.
+5. **Verify by hand:** open every source link, check the date and the claim, and confirm each finance contact on LinkedIn before using a name. The app labels partially verified contacts as such.
+6. **Draft outreach** from the Outreach page (Generate), then edit. Each draft may only use facts on the company page. The tool never sends anything.
+7. **Track** status in the Lead Tracker. Setting a lead to "Contacted" adds a day-5 follow-up date.
+
+### Prompts and tools used to build this
+- The research prompt above (`prompts/`) and the draft templates in `lib/outreach.js`.
+- Claude Code in the Claude desktop app wrote the app and ran the checks. Web research for each company's recent public communication was delegated to Claude research subagents (web search and page fetch), and key claims were re-checked by fetching the pages and searching for the exact phrases. No separate Claude "skills" were invoked.
+- Page claims that could not be opened (for example sites behind a browser check, and LinkedIn profiles) are recorded as not verified in the company notes and in `PRODUCTION_AUDIT.md`.
+
+## Honest status of the research
+Contacts were supplied from public research and are mostly **partially verified**: LinkedIn profiles were not opened by the build tooling. Two named finance contacts (Boldfit, goSTOPS) were not found on any accessible page, so their drafts keep `[Name]`. See `OUTREACH.md` and the company notes for details. No outreach has been sent.
