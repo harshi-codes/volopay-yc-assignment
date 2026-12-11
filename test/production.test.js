@@ -113,3 +113,13 @@ test('hosted without APP_PASSWORD refuses everything; unreadable data is a 503',
   mock.kv.set(key, good);
   assert.equal((await call('/api/companies')).status, 200);
 });
+
+test('api entry restores the original path that the Vercel rewrite moves into __p', async () => {
+  const { restoreUrl } = await import('../api/index.js');
+  assert.equal(restoreUrl('/api?__p=/api/health'), '/api/health');
+  assert.equal(restoreUrl('/api?__p=/'), '/');
+  assert.equal(restoreUrl('/api?__p=/api/companies&x=1'), '/api/companies?x=1');
+  assert.equal(restoreUrl('/api/health'), '/api/health');
+  const r = await fetch(base + '/api?__p=/api/health');
+  assert.equal(r.status, 200);
+});
