@@ -1,6 +1,6 @@
 {
-  "takenAt": "2026-12-11T07:36:55.292Z",
-  "note": "Live data after promoting Chowman and Comet",
+  "takenAt": "2026-12-11T07:52:13.936Z",
+  "note": "Live data after contact enrichment 2026-12-11",
   "config": {
     "marketName": "Indian consumer, hospitality and F&B brands growing across many locations",
     "description": "Consumer brands, hostels, hotels and restaurant or dessert chains in India that run many locations (stores, outlets, properties) and are expanding, so spend spreads across more people, vendors and sites.",
@@ -54,7 +54,7 @@
       "name": "Boba Bhai",
       "website": "https://www.bobabhai.com/",
       "industry": "Bubble tea / QSR chain",
-      "hq": "",
+      "hq": "Bengaluru, Karnataka",
       "fundingRound": "Series B",
       "fundingAmount": "$18M",
       "fundingDate": "2026-11-19",
@@ -71,10 +71,10 @@
       "founder": "Dhruv Kohli",
       "founderSourceUrl": "https://inc42.com/buzz/boba-bhai-bags-18-mn-to-build-a-multi-brand-qsr-chain/",
       "financeName": "Kishore SM",
-      "financeRole": "CFO / Group CFO",
+      "financeRole": "CFO",
       "targetRole": "CFO",
       "financeSourceUrl": "https://inc42.com/company/boba-bhai/people/",
-      "linkedinUrl": "",
+      "linkedinUrl": "https://in.linkedin.com/in/kishoresm",
       "whyNow": "Hundreds of new outlets = outlet-level spend and vendor payments at once",
       "relevance": "",
       "painPoints": "",
@@ -87,42 +87,29 @@
       "outreachStatus": "Drafted",
       "lastContacted": "",
       "followUpDate": "",
-      "notes": "Source CSV note: Audited 2026-12-11: Inc42 and YourStory pages fetched, both dated 2026-11-19. CFO name comes from one Inc42 company-profile page (an aggregator); confirm on LinkedIn. | Source audit 2026-12-11: funding (Inc42, 2026-11-19) and expansion (Indian Startup News, 2026-11-19: 250-300 outlets, 12 months, Left Lane) support the draft. YourStory confirmation URL blocked my automated check (browser challenge), so it is not re-verified. CFO name: Inc42 company-profile page lists Kishore SM as Chief Financial Officer (aggregator, undated); \"Group CFO\" and the current role are from the user. Add a LinkedIn URL to confirm.",
+      "notes": "Source CSV note: Audited 2026-12-11: Inc42 and YourStory pages fetched, both dated 2026-11-19. CFO name comes from one Inc42 company-profile page (an aggregator); confirm on LinkedIn. | Source audit 2026-12-11: funding (Inc42, 2026-11-19) and expansion (Indian Startup News, 2026-11-19: 250-300 outlets, 12 months, Left Lane) support the draft. YourStory confirmation URL blocked my automated check (browser challenge), so it is not re-verified. CFO name: Inc42 company-profile page lists Kishore SM as Chief Financial Officer (aggregator, undated); \"Group CFO\" and the current role are from the user. Add a LinkedIn URL to confirm. | 2026-12-11 Contact enrichment supplied by the user (public research); LinkedIn not opened by me: https://in.linkedin.com/in/kishoresm. PARTIALLY VERIFIED: Inc42 profile (original source, kept) plus LinkedIn URL supplied.",
       "drafts": {
         "firstEmail": "Subject: 250+ outlets in 12 months — how will you see outlet spend?\nHi Kishore, congrats on the $18M Series B led by Left Lane. With 250-300 outlets planned over the next 12 months, every opening brings new vendors and day-to-day outlet spend. Volopay gives finance one place to issue cards, set approvals and see spend by outlet, synced to your accounting. Worth 15 minutes to see if it fits how you're planning to run openings?",
-        "liConnect": "",
-        "liFollowup": "",
-        "followupEmail": "Hi [Name], following up in case my note got buried. Since the round, the question we hear most is \"who approved this spend?\" — not hard to fix before it becomes a month-end puzzle. If useful, I can send a one-page checklist for the first 90 days after a raise, no call needed."
+        "liConnect": "Hi Kishore, congrats on Boba Bhai's Series B. I speak with finance teams at fast-growing consumer brands about spend control and would be glad to connect.",
+        "liFollowup": "Thanks for connecting, Kishore. With 250-300 outlets planned over the next 12 months, the question I hear most from finance teams is \"who approved this spend, and for which store or campaign?\" Do you approve centrally today, or by team? Happy to send a one-page checklist for the first 90 days after a raise, no call needed.",
+        "followupEmail": "Subject: Re: Boba Bhai — keeping spend visible as you grow\nHi Kishore,\n\nFollowing up in case my note got buried. Since the Series B, finance usually gets asked \"who approved this?\" more often, and it is easier to fix before month-end becomes a puzzle.\n\nIf useful, I can send a one-page checklist for the first 90 days after a raise. No call needed.\n\n[Your name]"
       },
       "createdAt": "2026-12-11T06:14:27.565Z",
-      "updatedAt": "2026-12-11T06:57:14.897Z",
+      "updatedAt": "2026-12-11T07:52:11.889Z",
       "source": "data/targets.csv",
       "priority": true,
       "audit": {
         "triggerStatus": "Verified",
-        "financeStatus": "Aggregator only",
+        "financeStatus": "Identified",
         "marketFit": "in",
         "ageDays": 22,
         "outdated": false,
-        "flags": [
-          {
-            "severity": "medium",
-            "code": "finance_aggregator",
-            "msg": "Finance contact comes only from a data-aggregator profile. Add the verified LinkedIn URL to confirm before outreach."
-          },
-          {
-            "severity": "low",
-            "code": "no_hq",
-            "msg": "Headquarters missing."
-          }
-        ],
-        "completeness": 84,
+        "flags": [],
+        "completeness": 95,
         "missing": [
-          "Headquarters",
-          "LinkedIn URL",
           "Volopay relevance"
         ],
-        "score": 88,
+        "score": 100,
         "breakdown": [
           {
             "label": "Funding trigger",
@@ -130,7 +117,7 @@
           },
           {
             "label": "Finance decision-maker",
-            "points": 10
+            "points": 20
           },
           {
             "label": "Market fit",
@@ -146,18 +133,18 @@
           },
           {
             "label": "Data completeness",
-            "points": 8
+            "points": 10
           }
         ],
         "draftable": true,
-        "ready": false,
-        "needsVerification": true
+        "ready": true,
+        "needsVerification": false
       }
     },
     {
       "id": "e13f1cad84",
       "name": "GIVA",
-      "website": "",
+      "website": "https://www.giva.co/",
       "industry": "Jewellery D2C + retail",
       "hq": "Bengaluru",
       "fundingRound": "Undisclosed (round type not confirmed)",
@@ -179,8 +166,8 @@
       "financeName": "Aditya Todi",
       "financeRole": "CFO",
       "targetRole": "CFO / VP Finance",
-      "financeSourceUrl": "",
-      "linkedinUrl": "",
+      "financeSourceUrl": "https://in.linkedin.com/in/aditya-todi-4b01887",
+      "linkedinUrl": "https://in.linkedin.com/in/aditya-todi-4b01887",
       "whyNow": "160 new stores plus new manufacturing plus debt = spend control and reporting need",
       "relevance": "",
       "painPoints": "",
@@ -193,7 +180,7 @@
       "outreachStatus": "Drafted",
       "lastContacted": "",
       "followUpDate": "",
-      "notes": "Source CSV note: Audited 2026-12-11: Inc42 and YourStory fetched, both dated 2026-11-03. Round type (Series C/D etc.) not stated in sources. | Website not recorded: giva.co loads but its page text could not be matched to the company. | Contact supplied by the user as publicly verified (LinkedIn); not independently checked and no source URL recorded. Alternate finance contact: Parag Garg, VP Finance (supplied by the user). Source audit 2026-12-11: Inc42 (2026-11-03) supports Multiples-led round, 160 new stores in FY27 and manufacturing mentions. YourStory confirmation URL blocked my check. The BlackSoil Rs 90 Cr debt claim is NOT in the cited page and is unconfirmed.",
+      "notes": "Source CSV note: Audited 2026-12-11: Inc42 and YourStory fetched, both dated 2026-11-03. Round type (Series C/D etc.) not stated in sources. | Website not recorded: giva.co loads but its page text could not be matched to the company. | Contact supplied by the user as publicly verified (LinkedIn); not independently checked and no source URL recorded. Alternate finance contact: Parag Garg, VP Finance (supplied by the user). Source audit 2026-12-11: Inc42 (2026-11-03) supports Multiples-led round, 160 new stores in FY27 and manufacturing mentions. YourStory confirmation URL blocked my check. The BlackSoil Rs 90 Cr debt claim is NOT in the cited page and is unconfirmed. | 2026-12-11 Contact enrichment supplied by the user (public research); LinkedIn not opened by me: https://in.linkedin.com/in/aditya-todi-4b01887. PARTIALLY VERIFIED: LinkedIn URL supplied. Parag Garg (VP Finance) stays as alternate.",
       "drafts": {
         "firstEmail": "",
         "liConnect": "Hi Aditya, saw the Multiples-led round and the plan for 160 new stores in FY27. New stores plus new manufacturing usually mean finance gets many more vendors and approvals to track. Volopay helps finance teams control that spend before it becomes month-end cleanup. Happy to share how other fast-opening retail teams set it up?",
@@ -201,34 +188,21 @@
         "followupEmail": "Hi [Name], following up in case my note got buried. Since the round, the question we hear most is \"who approved this spend?\" — not hard to fix before it becomes a month-end puzzle. If useful, I can send a one-page checklist for the first 90 days after a raise, no call needed."
       },
       "createdAt": "2026-12-11T06:14:27.565Z",
-      "updatedAt": "2026-12-11T06:57:21.082Z",
+      "updatedAt": "2026-12-11T07:52:08.091Z",
       "source": "data/targets.csv",
       "priority": true,
       "audit": {
         "triggerStatus": "Verified",
-        "financeStatus": "Unsourced",
+        "financeStatus": "Identified",
         "marketFit": "in",
         "ageDays": 38,
         "outdated": false,
-        "flags": [
-          {
-            "severity": "high",
-            "code": "finance_unsourced",
-            "msg": "Finance contact has no source URL."
-          },
-          {
-            "severity": "low",
-            "code": "no_website",
-            "msg": "Website missing."
-          }
-        ],
-        "completeness": 84,
+        "flags": [],
+        "completeness": 95,
         "missing": [
-          "Website",
-          "LinkedIn URL",
           "Volopay relevance"
         ],
-        "score": 73,
+        "score": 95,
         "breakdown": [
           {
             "label": "Funding trigger",
@@ -236,7 +210,7 @@
           },
           {
             "label": "Finance decision-maker",
-            "points": 0
+            "points": 20
           },
           {
             "label": "Market fit",
@@ -252,12 +226,12 @@
           },
           {
             "label": "Data completeness",
-            "points": 8
+            "points": 10
           }
         ],
         "draftable": true,
-        "ready": false,
-        "needsVerification": true
+        "ready": true,
+        "needsVerification": false
       }
     },
     {
@@ -281,11 +255,11 @@
       "marketFit": "in",
       "founder": "Pallav Bihani / Aasshna Guptaa",
       "founderSourceUrl": "https://dealroom.co/news/161713-india-s-boldfit-raises-41-8m-series-b-led-by-bharat-value-fund/",
-      "financeName": "NOT FOUND - verify on LinkedIn",
-      "financeRole": "",
+      "financeName": "Vinay Rotti",
+      "financeRole": "Strategic finance leader (exact current title to verify)",
       "targetRole": "CFO / Head of Finance",
-      "financeSourceUrl": "",
-      "linkedinUrl": "",
+      "financeSourceUrl": "https://in.linkedin.com/in/vinayrotti",
+      "linkedinUrl": "https://in.linkedin.com/in/vinayrotti",
       "whyNow": "Big round plus retail stores plus marketing spend across channels",
       "relevance": "",
       "painPoints": "",
@@ -298,7 +272,7 @@
       "outreachStatus": "Drafted",
       "lastContacted": "",
       "followUpDate": "",
-      "notes": "Source CSV note: Audited 2026-12-11: YourStory, Dealroom and Inc42 fetched, all dated 2026-10-12. No finance head found. | Operations contact: Oliver Kaye, COO (supplied by the user). He is NOT a finance contact; the finance owner is still unverified. Source audit 2026-12-11: Dealroom (2026-10-12) confirms $41.8M Series B led by Bharat Value Fund; Inc42 (2026-10-12) supports the retail expansion. The YourStory funding URL blocked my check. The draft's \"heavy marketing spend\" was reworded because the sources only mention marketing.",
+      "notes": "Source CSV note: Audited 2026-12-11: YourStory, Dealroom and Inc42 fetched, all dated 2026-10-12. No finance head found. | Operations contact: Oliver Kaye, COO (supplied by the user). He is NOT a finance contact; the finance owner is still unverified. Source audit 2026-12-11: Dealroom (2026-10-12) confirms $41.8M Series B led by Bharat Value Fund; Inc42 (2026-10-12) supports the retail expansion. The YourStory funding URL blocked my check. The draft's \"heavy marketing spend\" was reworded because the sources only mention marketing. | 2026-12-11 Contact enrichment supplied by the user (public research); LinkedIn not opened by me: https://in.linkedin.com/in/vinayrotti. PARTIALLY VERIFIED: exact title uncertain. Oliver Kaye (COO) stays as the operations contact.",
       "drafts": {
         "firstEmail": "Subject: After the Series B — store spend and marketing cards\nHi [Name], congrats on the Series B. Moving into retail alongside marketing spend means more people spending on more tools. Volopay lets finance issue cards with limits per person or campaign, route approvals, and sync to accounting. Would a 15-minute look be useful?",
         "liConnect": "",
@@ -306,30 +280,21 @@
         "followupEmail": "Hi [Name], following up in case my note got buried. Since the round, the question we hear most is \"who approved this spend?\" — not hard to fix before it becomes a month-end puzzle. If useful, I can send a one-page checklist for the first 90 days after a raise, no call needed."
       },
       "createdAt": "2026-12-11T06:14:27.565Z",
-      "updatedAt": "2026-12-11T06:57:23.896Z",
+      "updatedAt": "2026-12-11T07:52:01.186Z",
       "source": "data/targets.csv",
       "priority": true,
       "audit": {
         "triggerStatus": "Verified",
-        "financeStatus": "Founder only",
+        "financeStatus": "Identified",
         "marketFit": "in",
         "ageDays": 60,
         "outdated": false,
-        "flags": [
-          {
-            "severity": "high",
-            "code": "no_finance",
-            "msg": "No CFO / finance head identified. Only a founder is known, and a founder is not treated as the CFO."
-          }
-        ],
-        "completeness": 79,
+        "flags": [],
+        "completeness": 95,
         "missing": [
-          "CFO / finance head",
-          "Finance role",
-          "LinkedIn URL",
           "Volopay relevance"
         ],
-        "score": 78,
+        "score": 95,
         "breakdown": [
           {
             "label": "Funding trigger",
@@ -337,7 +302,7 @@
           },
           {
             "label": "Finance decision-maker",
-            "points": 5
+            "points": 20
           },
           {
             "label": "Market fit",
@@ -353,12 +318,12 @@
           },
           {
             "label": "Data completeness",
-            "points": 8
+            "points": 10
           }
         ],
         "draftable": true,
-        "ready": false,
-        "needsVerification": true
+        "ready": true,
+        "needsVerification": false
       }
     },
     {
@@ -385,10 +350,10 @@
       "founder": "Mansi Baranwal / Aditya Mukherjee",
       "founderSourceUrl": "https://india.entrepreneur.com/business-news/troovy-raises-rs-100-crore-in-series-b-round-led-by-fireside-ventures",
       "financeName": "Pushpinder Kaur",
-      "financeRole": "Finance transformation / controllership (exact current title to be verified manually)",
+      "financeRole": "Finance Transformation & Controllership Leader",
       "targetRole": "Finance head",
-      "financeSourceUrl": "",
-      "linkedinUrl": "",
+      "financeSourceUrl": "https://in.linkedin.com/in/kaurpushpinder",
+      "linkedinUrl": "https://in.linkedin.com/in/kaurpushpinder",
       "whyNow": "Quick-commerce and offline distribution scaling = many vendors and trade spend",
       "relevance": "",
       "painPoints": "",
@@ -401,7 +366,7 @@
       "outreachStatus": "Drafted",
       "lastContacted": "",
       "followUpDate": "",
-      "notes": "Source CSV note: Audited 2026-12-11: YourStory, Entrepreneur India and Inc42 fetched, all dated 2026-10-27. No finance head found. | Contact supplied by the user as publicly verified (LinkedIn); not independently checked and no source URL recorded. Exact title needs manual verification. Source audit 2026-12-11: Entrepreneur India (2026-10-27) confirms Rs 100 Cr Series B led by Fireside; Inc42 (2026-10-27) supports offline expansion, manufacturing and quick commerce. YourStory funding URL blocked my check.",
+      "notes": "Source CSV note: Audited 2026-12-11: YourStory, Entrepreneur India and Inc42 fetched, all dated 2026-10-27. No finance head found. | Contact supplied by the user as publicly verified (LinkedIn); not independently checked and no source URL recorded. Exact title needs manual verification. Source audit 2026-12-11: Entrepreneur India (2026-10-27) confirms Rs 100 Cr Series B led by Fireside; Inc42 (2026-10-27) supports offline expansion, manufacturing and quick commerce. YourStory funding URL blocked my check. | 2026-12-11 Contact enrichment supplied by the user (public research); LinkedIn not opened by me: https://in.linkedin.com/in/kaurpushpinder. PARTIALLY VERIFIED: exact current title to verify.",
       "drafts": {
         "firstEmail": "",
         "liConnect": "Hi Pushpinder, congrats on the Series B with Fireside. With manufacturing, quick commerce and offline distribution all scaling, vendor payments and approvals multiply quickly. Volopay helps finance keep vendor payments and spend approvals in one place. Open to a short chat?",
@@ -409,34 +374,28 @@
         "followupEmail": "Hi [Name], following up in case my note got buried. Since the round, the question we hear most is \"who approved this spend?\" — not hard to fix before it becomes a month-end puzzle. If useful, I can send a one-page checklist for the first 90 days after a raise, no call needed."
       },
       "createdAt": "2026-12-11T06:14:27.565Z",
-      "updatedAt": "2026-12-11T06:57:21.841Z",
+      "updatedAt": "2026-12-11T07:52:05.238Z",
       "source": "data/targets.csv",
       "priority": true,
       "audit": {
         "triggerStatus": "Verified",
-        "financeStatus": "Unsourced",
+        "financeStatus": "Identified",
         "marketFit": "in",
         "ageDays": 45,
         "outdated": false,
         "flags": [
-          {
-            "severity": "high",
-            "code": "finance_unsourced",
-            "msg": "Finance contact has no source URL."
-          },
           {
             "severity": "low",
             "code": "no_website",
             "msg": "Website missing."
           }
         ],
-        "completeness": 84,
+        "completeness": 89,
         "missing": [
           "Website",
-          "LinkedIn URL",
           "Volopay relevance"
         ],
-        "score": 73,
+        "score": 94,
         "breakdown": [
           {
             "label": "Funding trigger",
@@ -444,7 +403,7 @@
           },
           {
             "label": "Finance decision-maker",
-            "points": 0
+            "points": 20
           },
           {
             "label": "Market fit",
@@ -460,12 +419,12 @@
           },
           {
             "label": "Data completeness",
-            "points": 8
+            "points": 9
           }
         ],
         "draftable": true,
-        "ready": false,
-        "needsVerification": true
+        "ready": true,
+        "needsVerification": false
       }
     },
     {
@@ -501,21 +460,21 @@
       "strategy": "",
       "channel": "LinkedIn",
       "fundingHistory": "Pre-Series A $1.5M led by Prath Ventures (per Inc42)",
-      "contactName": "",
-      "contactDesignation": "",
+      "contactName": "Sarthak Aggarwal",
+      "contactDesignation": "Co-founder",
       "researchStatus": "Watchlist",
-      "outreachStatus": "Not started",
+      "outreachStatus": "Drafted",
       "lastContacted": "",
       "followUpDate": "",
-      "notes": "Source CSV note: Audited 2026-12-11: YourStory, Entrackr and Inc42 fetched, all dated 2026-09-10. Outside the default 60-day window. An early Entrackr exclusive said Rs 56.25 Cr. | Moved to watchlist 2026-12-11: no recent independent trigger (latest round 2026-09-10, outside the 60-day window). Kept in the database; promote if a new dated, independently sourced trigger appears.",
+      "notes": "Source CSV note: Audited 2026-12-11: YourStory, Entrackr and Inc42 fetched, all dated 2026-09-10. Outside the default 60-day window. An early Entrackr exclusive said Rs 56.25 Cr. | Moved to watchlist 2026-12-11: no recent independent trigger (latest round 2026-09-10, outside the 60-day window). Kept in the database; promote if a new dated, independently sourced trigger appears. | 2026-12-11 Contact enrichment supplied by the user (public research); LinkedIn not opened by me: https://in.linkedin.com/in/sarthak-aggarwal-b8ab5445. Finance owner NOT FOUND - verify. Website not set: domain not independently confirmed.",
       "drafts": {
-        "firstEmail": "",
+        "firstEmail": "Subject: Theater — keeping spend visible as you grow\nHi [Name],\n\nCongrats on the Rs 75 Cr Series A led by Niveshaay. With offline expansion across Tier 1 and Tier 2 cities, there will be a lot more everyday spend to keep track of.\n\nThat usually means finance is approving spend across more people, vendors and locations at the same time. Volopay gives finance one place to set card limits and approvals and sync everything to the books.\n\nCurious how your team handles this today. Worth 15 minutes?\n\n[Your name]",
         "liConnect": "",
         "liFollowup": "",
         "followupEmail": ""
       },
       "createdAt": "2026-12-11T06:14:27.565Z",
-      "updatedAt": "2026-12-11T06:57:24.733Z",
+      "updatedAt": "2026-12-11T07:51:53.047Z",
       "source": "data/targets.csv",
       "audit": {
         "triggerStatus": "Verified",
@@ -612,13 +571,13 @@
       "strategy": "",
       "channel": "LinkedIn",
       "fundingHistory": "Shark Tank India deal of ₹2.5 Cr at a ₹50 Cr valuation (per Indian Startup Times)",
-      "contactName": "",
-      "contactDesignation": "",
+      "contactName": "Amay Thakkar",
+      "contactDesignation": "Co-founder (operations, supply chain and finance responsibilities)",
       "researchStatus": "Needs verification",
       "outreachStatus": "Not started",
       "lastContacted": "",
       "followUpDate": "",
-      "notes": "Source CSV note: Audited 2026-12-11: YourStory roundup, Indian Startup Times and Local Samosa fetched, all dated 2026-11-03, all confirm the round and the 40-outlet plan. Founders named in one search result only, not recorded.",
+      "notes": "Source CSV note: Audited 2026-12-11: YourStory roundup, Indian Startup Times and Local Samosa fetched, all dated 2026-11-03, all confirm the round and the 40-outlet plan. Founders named in one search result only, not recorded. | 2026-12-11 Contact enrichment supplied by the user (public research); LinkedIn not opened by me: https://in.linkedin.com/in/amay-thakkar-83506a139. PARTIALLY VERIFIED: a co-founder with finance duties is not recorded as a finance owner. Finance owner NOT FOUND - verify.",
       "drafts": {
         "firstEmail": "",
         "liConnect": "",
@@ -626,7 +585,7 @@
         "followupEmail": ""
       },
       "createdAt": "2026-12-11T06:14:27.565Z",
-      "updatedAt": "2026-12-11T06:22:36.690Z",
+      "updatedAt": "2026-12-11T07:51:50.550Z",
       "source": "data/targets.csv",
       "audit": {
         "triggerStatus": "Verified",
@@ -713,13 +672,13 @@
       "strategy": "",
       "channel": "LinkedIn",
       "fundingHistory": "Pre-Series A led by Prime Venture Partners, Feb 2026 (per Entrackr)",
-      "contactName": "",
-      "contactDesignation": "",
+      "contactName": "Harini Rajagopalan",
+      "contactDesignation": "Co-founder & CEO",
       "researchStatus": "Needs verification",
       "outreachStatus": "Not started",
       "lastContacted": "",
       "followUpDate": "",
-      "notes": "Source CSV note: Audited 2026-12-11: earlier flagged single-source. Inc42 (2026-12-09), BW Disrupt and StartupTalky now confirm the round. Founders named in a Feb 2026 Entrackr article. | Online-first brand; quick commerce and offline are named as channels to strengthen, not a store roll-out.",
+      "notes": "Source CSV note: Audited 2026-12-11: earlier flagged single-source. Inc42 (2026-12-09), BW Disrupt and StartupTalky now confirm the round. Founders named in a Feb 2026 Entrackr article. | Online-first brand; quick commerce and offline are named as channels to strengthen, not a store roll-out. | 2026-12-11 Contact enrichment supplied by the user (public research); LinkedIn not opened by me: https://in.linkedin.com/in/r-harini. Founder name also matches the existing founder field. Finance owner NOT FOUND - verify.",
       "drafts": {
         "firstEmail": "",
         "liConnect": "",
@@ -727,7 +686,7 @@
         "followupEmail": ""
       },
       "createdAt": "2026-12-11T06:14:27.565Z",
-      "updatedAt": "2026-12-11T06:22:37.839Z",
+      "updatedAt": "2026-12-11T07:51:51.494Z",
       "source": "data/targets.csv",
       "audit": {
         "triggerStatus": "Verified",
@@ -786,7 +745,7 @@
       "name": "Comet",
       "website": "https://www.wearcomet.com/",
       "industry": "Sneakers D2C",
-      "hq": "",
+      "hq": "Bengaluru, Karnataka",
       "fundingRound": "Series B",
       "fundingAmount": "~$10.5M",
       "fundingDate": "2026-09-04",
@@ -814,13 +773,13 @@
       "strategy": "",
       "channel": "LinkedIn",
       "fundingHistory": "Series A ₹42.3 Cr led by Elevation Capital, 2024 (per Entrepreneur India)",
-      "contactName": "",
-      "contactDesignation": "",
+      "contactName": "Dishant Daryani",
+      "contactDesignation": "Co-founder",
       "researchStatus": "Needs verification",
       "outreachStatus": "Not started",
       "lastContacted": "",
       "followUpDate": "",
-      "notes": "Source CSV note: Added 2026-12-11. YourStory, Entrepreneur India and Inc42 fetched, all dated 2026-09-04. Outside the default 60-day window. A regulatory filing reportedly showed Rs 98.75 Cr. | Kept as a candidate 2026-12-11: Comet opened a Pacific Mall store in Jaipur on 2026-11-17 (Indian Retailer 2026-11-17 and D2C Insider Pulse 2026-11-18, both fetched and checked; Indian Retailer is the origin so the two are not fully independent). Reports ~12 stores and a target of 20 by end of FY27. Series B (Sept 2026) is outside the date window. | Promoted to the qualified list 2026-12-11 (user decision), based on the Jaipur Pacific Mall store opening on 2026-11-17. Series B (Sept 2026) is outside the date window.",
+      "notes": "Source CSV note: Added 2026-12-11. YourStory, Entrepreneur India and Inc42 fetched, all dated 2026-09-04. Outside the default 60-day window. A regulatory filing reportedly showed Rs 98.75 Cr. | Kept as a candidate 2026-12-11: Comet opened a Pacific Mall store in Jaipur on 2026-11-17 (Indian Retailer 2026-11-17 and D2C Insider Pulse 2026-11-18, both fetched and checked; Indian Retailer is the origin so the two are not fully independent). Reports ~12 stores and a target of 20 by end of FY27. Series B (Sept 2026) is outside the date window. | Promoted to the qualified list 2026-12-11 (user decision), based on the Jaipur Pacific Mall store opening on 2026-11-17. Series B (Sept 2026) is outside the date window. | 2026-12-11 Contact enrichment supplied by the user (public research); LinkedIn not opened by me: https://in.linkedin.com/in/dishantdaryani. Founder name matches existing founder field. Finance owner NOT FOUND - verify.",
       "drafts": {
         "firstEmail": "",
         "liConnect": "",
@@ -828,7 +787,7 @@
         "followupEmail": ""
       },
       "createdAt": "2026-12-11T06:14:27.565Z",
-      "updatedAt": "2026-12-11T07:36:54.208Z",
+      "updatedAt": "2026-12-11T07:52:10.858Z",
       "source": "data/targets.csv",
       "audit": {
         "triggerStatus": "Verified",
@@ -846,22 +805,16 @@
             "severity": "high",
             "code": "no_finance",
             "msg": "No CFO / finance head identified. Only a founder is known, and a founder is not treated as the CFO."
-          },
-          {
-            "severity": "low",
-            "code": "no_hq",
-            "msg": "Headquarters missing."
           }
         ],
-        "completeness": 74,
+        "completeness": 79,
         "missing": [
-          "Headquarters",
           "CFO / finance head",
           "Finance role",
           "LinkedIn URL",
           "Volopay relevance"
         ],
-        "score": 62,
+        "score": 63,
         "breakdown": [
           {
             "label": "Funding trigger",
@@ -885,7 +838,7 @@
           },
           {
             "label": "Data completeness",
-            "points": 7
+            "points": 8
           }
         ],
         "draftable": false,
@@ -915,8 +868,8 @@
       "marketFit": "in",
       "founder": "Siddharth Dungarwal (founder and CEO)",
       "founderSourceUrl": "https://india.entrepreneur.com/news-and-trends/snitch-raises-up-to-usd-40-mn-in-series-b-led-by-360-one/492568",
-      "financeName": "NOT FOUND - verify on LinkedIn",
-      "financeRole": "",
+      "financeName": "Mukesh Dhoot",
+      "financeRole": "Senior VP - Finance",
       "targetRole": "",
       "financeSourceUrl": "",
       "linkedinUrl": "",
@@ -926,13 +879,13 @@
       "strategy": "",
       "channel": "LinkedIn",
       "fundingHistory": "",
-      "contactName": "",
-      "contactDesignation": "",
+      "contactName": "Mukesh Dhoot",
+      "contactDesignation": "Senior VP - Finance",
       "researchStatus": "Watchlist",
       "outreachStatus": "Not started",
       "lastContacted": "",
       "followUpDate": "",
-      "notes": "Added by request. Latest round found is from June 2025, so it is outside the date window. No finance leader is publicly named. | Moved to watchlist 2026-12-11: no recent independent trigger (latest round 2025-06-02, outside the 60-day window). Kept in the database; promote if a new dated, independently sourced trigger appears.",
+      "notes": "Added by request. Latest round found is from June 2025, so it is outside the date window. No finance leader is publicly named. | Moved to watchlist 2026-12-11: no recent independent trigger (latest round 2025-06-02, outside the 60-day window). Kept in the database; promote if a new dated, independently sourced trigger appears. | 2026-12-11 Contact enrichment supplied by the user (public research); LinkedIn not opened by me. PARTIALLY VERIFIED: based on a company appointment announcement; no URL was supplied and the individual profile is unverified, so finance source is missing.",
       "drafts": {
         "firstEmail": "",
         "liConnect": "",
@@ -940,11 +893,11 @@
         "followupEmail": ""
       },
       "createdAt": "2026-12-11T06:29:43.072Z",
-      "updatedAt": "2026-12-11T06:57:26.312Z",
+      "updatedAt": "2026-12-11T07:51:59.604Z",
       "source": "manual",
       "audit": {
         "triggerStatus": "Verified",
-        "financeStatus": "Founder only",
+        "financeStatus": "Unsourced",
         "marketFit": "in",
         "ageDays": 557,
         "outdated": true,
@@ -956,19 +909,17 @@
           },
           {
             "severity": "high",
-            "code": "no_finance",
-            "msg": "No CFO / finance head identified. Only a founder is known, and a founder is not treated as the CFO."
+            "code": "finance_unsourced",
+            "msg": "Finance contact has no source URL."
           }
         ],
-        "completeness": 74,
+        "completeness": 84,
         "missing": [
-          "CFO / finance head",
-          "Finance role",
           "LinkedIn URL",
           "Why now",
           "Volopay relevance"
         ],
-        "score": 62,
+        "score": 58,
         "breakdown": [
           {
             "label": "Funding trigger",
@@ -976,7 +927,7 @@
           },
           {
             "label": "Finance decision-maker",
-            "points": 5
+            "points": 0
           },
           {
             "label": "Market fit",
@@ -992,7 +943,7 @@
           },
           {
             "label": "Data completeness",
-            "points": 7
+            "points": 8
           }
         ],
         "draftable": false,
@@ -1032,13 +983,13 @@
       "strategy": "",
       "channel": "LinkedIn",
       "fundingHistory": "",
-      "contactName": "",
-      "contactDesignation": "",
+      "contactName": "Shubham Gupta",
+      "contactDesignation": "Co-founder",
       "researchStatus": "Watchlist",
       "outreachStatus": "Not started",
       "lastContacted": "",
       "followUpDate": "",
-      "notes": "Added by request. Round is from March 2026, outside the date window. Quick commerce was not mentioned in the fetched articles. No finance leader is publicly named. | Moved to watchlist 2026-12-11: no recent independent trigger (latest round 2026-03-06, outside the 60-day window). Kept in the database; promote if a new dated, independently sourced trigger appears.",
+      "notes": "Added by request. Round is from March 2026, outside the date window. Quick commerce was not mentioned in the fetched articles. No finance leader is publicly named. | Moved to watchlist 2026-12-11: no recent independent trigger (latest round 2026-03-06, outside the 60-day window). Kept in the database; promote if a new dated, independently sourced trigger appears. | 2026-12-11 Contact enrichment supplied by the user (public research); LinkedIn not opened by me: https://in.linkedin.com/in/shubham-gupta-335437211. Finance owner NOT FOUND - verify.",
       "drafts": {
         "firstEmail": "",
         "liConnect": "",
@@ -1046,7 +997,7 @@
         "followupEmail": ""
       },
       "createdAt": "2026-12-11T06:29:43.837Z",
-      "updatedAt": "2026-12-11T06:57:27.155Z",
+      "updatedAt": "2026-12-11T07:51:54.034Z",
       "source": "manual",
       "audit": {
         "triggerStatus": "Verified",
@@ -1109,7 +1060,7 @@
     {
       "id": "e6f6374bcf",
       "name": "Fae Beauty",
-      "website": "",
+      "website": "https://www.faebeauty.in/",
       "industry": "Beauty and makeup D2C",
       "hq": "Mumbai",
       "fundingRound": "Pre-Series A",
@@ -1128,24 +1079,24 @@
       "marketFit": "in",
       "founder": "Karishma Kewalramani (founder and CEO)",
       "founderSourceUrl": "https://www.outlookbusiness.com/news/d2c-brand-fae-beauty-raises-inr-17-cr-for-omnichannel-expansion",
-      "financeName": "NOT FOUND - verify on LinkedIn",
-      "financeRole": "",
+      "financeName": "Sahil Kewalramani",
+      "financeRole": "AVP - Finance & Accounts",
       "targetRole": "",
-      "financeSourceUrl": "",
-      "linkedinUrl": "",
+      "financeSourceUrl": "https://in.linkedin.com/in/sahil-kewalramani-85275896",
+      "linkedinUrl": "https://in.linkedin.com/in/sahil-kewalramani-85275896",
       "whyNow": "",
       "relevance": "",
       "painPoints": "",
       "strategy": "",
       "channel": "LinkedIn",
       "fundingHistory": "",
-      "contactName": "",
-      "contactDesignation": "",
+      "contactName": "Sahil Kewalramani",
+      "contactDesignation": "AVP - Finance & Accounts",
       "researchStatus": "Watchlist",
       "outreachStatus": "Not started",
       "lastContacted": "",
       "followUpDate": "",
-      "notes": "Added by request. Round is from November 2025, outside the date window. Official website not verified. No finance leader is publicly named. | Moved to watchlist 2026-12-11: no recent independent trigger (latest round 2025-11-24, outside the 60-day window). Kept in the database; promote if a new dated, independently sourced trigger appears.",
+      "notes": "Added by request. Round is from November 2025, outside the date window. Official website not verified. No finance leader is publicly named. | Moved to watchlist 2026-12-11: no recent independent trigger (latest round 2025-11-24, outside the 60-day window). Kept in the database; promote if a new dated, independently sourced trigger appears. | 2026-12-11 Contact enrichment supplied by the user (public research); LinkedIn not opened by me: https://in.linkedin.com/in/sahil-kewalramani-85275896. PARTIALLY VERIFIED: LinkedIn URL supplied, current role not confirmed by me.",
       "drafts": {
         "firstEmail": "",
         "liConnect": "",
@@ -1153,11 +1104,11 @@
         "followupEmail": ""
       },
       "createdAt": "2026-12-11T06:29:44.556Z",
-      "updatedAt": "2026-12-11T06:57:25.486Z",
+      "updatedAt": "2026-12-11T07:52:09.119Z",
       "source": "manual",
       "audit": {
         "triggerStatus": "Verified",
-        "financeStatus": "Founder only",
+        "financeStatus": "Identified",
         "marketFit": "in",
         "ageDays": 382,
         "outdated": true,
@@ -1166,28 +1117,14 @@
             "severity": "high",
             "code": "outdated",
             "msg": "Funding announcement (2025-11-24) is before the configured start date (2026-10-12)."
-          },
-          {
-            "severity": "high",
-            "code": "no_finance",
-            "msg": "No CFO / finance head identified. Only a founder is known, and a founder is not treated as the CFO."
-          },
-          {
-            "severity": "low",
-            "code": "no_website",
-            "msg": "Website missing."
           }
         ],
-        "completeness": 68,
+        "completeness": 89,
         "missing": [
-          "Website",
-          "CFO / finance head",
-          "Finance role",
-          "LinkedIn URL",
           "Why now",
           "Volopay relevance"
         ],
-        "score": 62,
+        "score": 79,
         "breakdown": [
           {
             "label": "Funding trigger",
@@ -1195,7 +1132,7 @@
           },
           {
             "label": "Finance decision-maker",
-            "points": 5
+            "points": 20
           },
           {
             "label": "Market fit",
@@ -1211,12 +1148,12 @@
           },
           {
             "label": "Data completeness",
-            "points": 7
+            "points": 9
           }
         ],
         "draftable": false,
         "ready": false,
-        "needsVerification": true
+        "needsVerification": false
       }
     },
     {
@@ -1242,7 +1179,7 @@
       "founder": "Pallavi Agarwal (founder and CEO)",
       "founderSourceUrl": "https://india.entrepreneur.com/news-and-trends/gostops-raises-inr-35-cr-in-series-a-to-expand-youth-travel/488303",
       "financeName": "Nikhil Agarwal",
-      "financeRole": "AVP Finance",
+      "financeRole": "AVP - Finance",
       "targetRole": "",
       "financeSourceUrl": "",
       "linkedinUrl": "",
@@ -1258,7 +1195,7 @@
       "outreachStatus": "Drafted",
       "lastContacted": "",
       "followUpDate": "",
-      "notes": "Priority target (strategy revision, 2026-12-11). Verified: Series A on 2 outlets (Entrepreneur India, Skift); Indore listed on the official homepage (fetched). The 2026-12-03 Indore press release (ThePrint, paid PNN/ANI release) was reported by the research agent; the page is behind a browser check and I could not open it myself. Not verified: lease vs partner-owned model; hiring (careers page links to an external job board); who runs finance. LinkedIn company page: https://www.linkedin.com/company/gostops (headcount band 501-1,000, \"351 employees\" link). Headline expansion target (100 locations by about March 2027) looks well behind pace at 30+ locations. Hospitality fit score (analyst judgement, 0-25 each): product fit 18, operational complexity 19, growth trigger 17, decision-maker access 8 = 62/100. | Contact supplied by the user as publicly verified (LinkedIn); not independently checked and no source URL recorded. Source audit 2026-12-11: Series A confirmed by Entrepreneur India (2025-03-11) and Skift (page dated 2025-03-18). The funding is stale (outside the date window). The Indore launch rests on a ThePrint paid press release (2026-12-03) that my check could not open (browser challenge); the official homepage lists an Indore hostel but gives no date. The draft's \"opened in Indore\" is therefore only partly supported.",
+      "notes": "Priority target (strategy revision, 2026-12-11). Verified: Series A on 2 outlets (Entrepreneur India, Skift); Indore listed on the official homepage (fetched). The 2026-12-03 Indore press release (ThePrint, paid PNN/ANI release) was reported by the research agent; the page is behind a browser check and I could not open it myself. Not verified: lease vs partner-owned model; hiring (careers page links to an external job board); who runs finance. LinkedIn company page: https://www.linkedin.com/company/gostops (headcount band 501-1,000, \"351 employees\" link). Headline expansion target (100 locations by about March 2027) looks well behind pace at 30+ locations. Hospitality fit score (analyst judgement, 0-25 each): product fit 18, operational complexity 19, growth trigger 17, decision-maker access 8 = 62/100. | Contact supplied by the user as publicly verified (LinkedIn); not independently checked and no source URL recorded. Source audit 2026-12-11: Series A confirmed by Entrepreneur India (2025-03-11) and Skift (page dated 2025-03-18). The funding is stale (outside the date window). The Indore launch rests on a ThePrint paid press release (2026-12-03) that my check could not open (browser challenge); the official homepage lists an Indore hostel but gives no date. The draft's \"opened in Indore\" is therefore only partly supported. | 2026-12-11 Contact enrichment supplied by the user (public research); LinkedIn not opened by me. PARTIALLY VERIFIED: LinkedIn profile URL needs manual confirmation; no source URL recorded.",
       "drafts": {
         "firstEmail": "Subject: 30+ locations, one view of spend\n\nHi Nikhil, congrats on the Indore launch. With 30+ goSTOPS locations, every property has its own repairs, supplies and local vendors. Volopay lets finance issue cards with limits per property or manager, route approvals, and see spend by location in one place.\n\nWould a 15-minute walkthrough be useful? If someone else owns finance operations, could you point me to them?",
         "liConnect": "Hi Nikhil, saw goSTOPS has opened in Indore, adding to 30+ locations. As properties multiply, finance usually inherits many small local vendor payments and approvals. Volopay gives finance per-property cards and one approval view. Open to a short chat?",
@@ -1266,7 +1203,7 @@
         "followupEmail": "Hi [Name], following up in case my note got buried. With new locations opening, the question we hear most is \"who approved this spend?\". It is easy to fix before it becomes a month-end puzzle. If useful, I can send a one-page checklist."
       },
       "createdAt": "2026-12-11T06:44:02.315Z",
-      "updatedAt": "2026-12-11T06:57:22.845Z",
+      "updatedAt": "2026-12-11T07:52:06.187Z",
       "source": "manual",
       "priority": true,
       "audit": {
@@ -1357,13 +1294,13 @@
       "channel": "LinkedIn",
       "fundingHistory": "",
       "priority": false,
-      "contactName": "",
-      "contactDesignation": "",
+      "contactName": "Debaditya Chaudhury",
+      "contactDesignation": "Founder / Managing Director",
       "researchStatus": "Needs verification",
       "outreachStatus": "Not started",
       "lastContacted": "",
       "followUpDate": "",
-      "notes": "The reported \"39 additional outlets\" is NOT in any source seen. Not Mumbai-based (Kolkata); no Shark Tank link found. Mostly company-owned outlets (founder 2023: franchising \"a big no\"; no newer statement). Claimed 2,000+ staff and turnover above ₹200 Cr (company-supplied). Bootstrapped, so no funding trigger. No finance or ops leader named. LinkedIn page not confirmed. Best of the candidate pool: verify a finance owner and a dated expansion announcement, then promote. Hospitality fit score (analyst judgement, 0-25 each): product fit 17, operational complexity 18, growth trigger 10, decision-maker access 6 = 51/100. | Promoted to the qualified list 2026-12-11 (user decision). No funding event: it is bootstrapped, so its trigger shows Unverified. The case rests on expansion (about 41 outlets, plan for 100 by 2030). No finance contact yet.",
+      "notes": "The reported \"39 additional outlets\" is NOT in any source seen. Not Mumbai-based (Kolkata); no Shark Tank link found. Mostly company-owned outlets (founder 2023: franchising \"a big no\"; no newer statement). Claimed 2,000+ staff and turnover above ₹200 Cr (company-supplied). Bootstrapped, so no funding trigger. No finance or ops leader named. LinkedIn page not confirmed. Best of the candidate pool: verify a finance owner and a dated expansion announcement, then promote. Hospitality fit score (analyst judgement, 0-25 each): product fit 17, operational complexity 18, growth trigger 10, decision-maker access 6 = 51/100. | Promoted to the qualified list 2026-12-11 (user decision). No funding event: it is bootstrapped, so its trigger shows Unverified. The case rests on expansion (about 41 outlets, plan for 100 by 2030). No finance contact yet. | 2026-12-11: Leadership info supplied by the user from a third-party research summary (not independently checked by me). Finance owner NOT FOUND: this person is a founder/operations/leadership contact, not a finance role. Source cited: chowman.net/about-us. No funding found; 41+ outlets. | 2026-12-11 Contact enrichment supplied by the user (public research); LinkedIn not opened by me. Leadership only (company about page). Finance owner NOT FOUND - verify.",
       "drafts": {
         "firstEmail": "",
         "liConnect": "",
@@ -1371,7 +1308,7 @@
         "followupEmail": ""
       },
       "createdAt": "2026-12-11T06:44:57.382Z",
-      "updatedAt": "2026-12-11T07:36:53.035Z",
+      "updatedAt": "2026-12-11T07:51:57.414Z",
       "source": "manual",
       "audit": {
         "triggerStatus": "Unverified",
@@ -1474,13 +1411,13 @@
       "channel": "LinkedIn",
       "fundingHistory": "",
       "priority": false,
-      "contactName": "",
-      "contactDesignation": "",
+      "contactName": "Dharamveer Singh Chauhan",
+      "contactDesignation": "Co-founder",
       "researchStatus": "Candidate pool",
       "outreachStatus": "Not started",
       "lastContacted": "",
       "followUpDate": "",
-      "notes": "Mostly franchise-operated (21-30% commission, per Indian Startup Times 2026-09-25), so property spend sits with franchisees. No recent priced round. Inc42 Datalabs (undated) lists a COO and an AVP Finance; both need LinkedIn confirmation. LinkedIn page: https://in.linkedin.com/company/zostel (~405 listed employees). Hospitality fit score (analyst judgement, 0-25 each): product fit 12, operational complexity 15, growth trigger 6, decision-maker access 12 = 45/100.",
+      "notes": "Mostly franchise-operated (21-30% commission, per Indian Startup Times 2026-09-25), so property spend sits with franchisees. No recent priced round. Inc42 Datalabs (undated) lists a COO and an AVP Finance; both need LinkedIn confirmation. LinkedIn page: https://in.linkedin.com/company/zostel (~405 listed employees). Hospitality fit score (analyst judgement, 0-25 each): product fit 12, operational complexity 15, growth trigger 6, decision-maker access 12 = 45/100. | 2026-12-11: Leadership info supplied by the user from a third-party research summary (not independently checked by me). Finance owner NOT FOUND: this person is a founder/operations/leadership contact, not a finance role. Listed in company databases (Crunchbase), not an official page. Also supplied: Dharamveer Singh Chauhan (Co-founder & Chairman). Earlier aggregator listing also named a COO and AVP Finance, still unconfirmed. | 2026-12-11 Contact enrichment supplied by the user (public research); LinkedIn not opened by me. Leadership only. CEO Aviral Gupta was listed in an earlier unverified summary. Finance owner NOT FOUND - verify.",
       "drafts": {
         "firstEmail": "",
         "liConnect": "",
@@ -1488,7 +1425,7 @@
         "followupEmail": ""
       },
       "createdAt": "2026-12-11T06:44:58.301Z",
-      "updatedAt": "2026-12-11T06:44:58.301Z",
+      "updatedAt": "2026-12-11T07:51:58.855Z",
       "source": "manual",
       "audit": {
         "triggerStatus": "Unverified",
@@ -1566,7 +1503,7 @@
     {
       "id": "8f30c2837c",
       "name": "Treebo",
-      "website": "",
+      "website": "https://www.treebo.com/",
       "industry": "Budget hotels",
       "hq": "Bengaluru",
       "fundingRound": "None recent",
@@ -1584,11 +1521,11 @@
       "marketFit": "weak",
       "founder": "Sidharth Gupta (co-founder and CEO)",
       "founderSourceUrl": "",
-      "financeName": "NOT FOUND - verify on LinkedIn",
-      "financeRole": "",
+      "financeName": "Vikrant Lele",
+      "financeRole": "EVP & Head - Finance",
       "targetRole": "",
-      "financeSourceUrl": "",
-      "linkedinUrl": "",
+      "financeSourceUrl": "https://in.linkedin.com/in/vikrant-lele-strategic-financial-leader",
+      "linkedinUrl": "https://in.linkedin.com/in/vikrant-lele-strategic-financial-leader",
       "whyNow": "",
       "relevance": "",
       "painPoints": "",
@@ -1596,13 +1533,13 @@
       "channel": "LinkedIn",
       "fundingHistory": "",
       "priority": false,
-      "contactName": "",
-      "contactDesignation": "",
+      "contactName": "Sidharth Gupta",
+      "contactDesignation": "CEO & Co-founder",
       "researchStatus": "Candidate pool",
       "outreachStatus": "Not started",
       "lastContacted": "",
       "followUpDate": "",
-      "notes": "Franchise-only growth plan (20% fee), so property spend sits with owners. Loss-making per a secondary source (FY24 ₹28 Cr loss). No current CFO found (a 2017 Head of Finance appointment only). treebo.com blocked automated checks, so the website is unverified. Hospitality fit score (analyst judgement, 0-25 each): product fit 10, operational complexity 14, growth trigger 6, decision-maker access 6 = 36/100.",
+      "notes": "Franchise-only growth plan (20% fee), so property spend sits with owners. Loss-making per a secondary source (FY24 ₹28 Cr loss). No current CFO found (a 2017 Head of Finance appointment only). treebo.com blocked automated checks, so the website is unverified. Hospitality fit score (analyst judgement, 0-25 each): product fit 10, operational complexity 14, growth trigger 6, decision-maker access 6 = 36/100. | 2026-12-11: Leadership info supplied by the user from a third-party research summary (not independently checked by me). Finance owner NOT FOUND: this person is a founder/operations/leadership contact, not a finance role. Source cited: careers.treebo.com. No recent funding trigger found. | 2026-12-11 Contact enrichment supplied by the user (public research); LinkedIn not opened by me: https://in.linkedin.com/in/vikrant-lele-strategic-financial-leader. PARTIALLY VERIFIED: LinkedIn URL supplied, current role not confirmed by me. Sidharth Gupta (CEO) stays as primary contact.",
       "drafts": {
         "firstEmail": "",
         "liConnect": "",
@@ -1610,11 +1547,11 @@
         "followupEmail": ""
       },
       "createdAt": "2026-12-11T06:44:59.328Z",
-      "updatedAt": "2026-12-11T06:44:59.328Z",
+      "updatedAt": "2026-12-11T07:52:12.732Z",
       "source": "manual",
       "audit": {
         "triggerStatus": "Unverified",
-        "financeStatus": "Founder only",
+        "financeStatus": "Identified",
         "marketFit": "weak",
         "ageDays": null,
         "outdated": false,
@@ -1630,36 +1567,22 @@
             "msg": "Funding date UNVERIFIED."
           },
           {
-            "severity": "high",
-            "code": "no_finance",
-            "msg": "No CFO / finance head identified. Only a founder is known, and a founder is not treated as the CFO."
-          },
-          {
             "severity": "medium",
             "code": "weak_fit",
             "msg": "Physical / quick-commerce expansion is not confirmed in the sources, so market fit is weak."
-          },
-          {
-            "severity": "low",
-            "code": "no_website",
-            "msg": "Website missing."
           }
         ],
-        "completeness": 42,
+        "completeness": 63,
         "missing": [
-          "Website",
           "Funding amount",
           "Funding date",
           "Funding source URL",
           "Independent confirmation",
-          "CFO / finance head",
-          "Finance role",
-          "LinkedIn URL",
           "Verification status",
           "Why now",
           "Volopay relevance"
         ],
-        "score": 24,
+        "score": 41,
         "breakdown": [
           {
             "label": "Funding trigger",
@@ -1667,7 +1590,7 @@
           },
           {
             "label": "Finance decision-maker",
-            "points": 5
+            "points": 20
           },
           {
             "label": "Market fit",
@@ -1683,7 +1606,7 @@
           },
           {
             "label": "Data completeness",
-            "points": 4
+            "points": 6
           }
         ],
         "draftable": false,
@@ -1724,13 +1647,13 @@
       "channel": "LinkedIn",
       "fundingHistory": "",
       "priority": false,
-      "contactName": "",
-      "contactDesignation": "",
+      "contactName": "Dr. Suhas B. Shetty",
+      "contactDesignation": "Founder & CEO",
       "researchStatus": "Candidate pool",
       "outreachStatus": "Not started",
       "lastContacted": "",
       "followUpDate": "",
-      "notes": "FY26 revenue reported at about ₹27 Cr against a ₹100 Cr target set in 2024. Outlet counts conflict (72 in 2024, about 15 in 2026). Company-owned today, with a franchise-style investor model proposed. No finance leader or LinkedIn page found. Hospitality fit score (analyst judgement, 0-25 each): product fit 9, operational complexity 12, growth trigger 9, decision-maker access 4 = 34/100.",
+      "notes": "FY26 revenue reported at about ₹27 Cr against a ₹100 Cr target set in 2024. Outlet counts conflict (72 in 2024, about 15 in 2026). Company-owned today, with a franchise-style investor model proposed. No finance leader or LinkedIn page found. Hospitality fit score (analyst judgement, 0-25 each): product fit 9, operational complexity 12, growth trigger 9, decision-maker access 4 = 34/100. | 2026-12-11: Leadership info supplied by the user from a third-party research summary (not independently checked by me). Finance owner NOT FOUND: this person is a founder/operations/leadership contact, not a finance role. LinkedIn URL supplied (unconfirmed): https://in.linkedin.com/in/suhas-b-shetty-2092a9112. Expansion plan (100+ outlets, ₹100 Cr manufacturing investment) is a reported plan, not a funding round; my own check found about 15 outlets now and shifting targets. | 2026-12-11 Contact enrichment supplied by the user (public research); LinkedIn not opened by me: https://in.linkedin.com/in/suhas-b-shetty-2092a9112. Finance owner NOT FOUND - verify.",
       "drafts": {
         "firstEmail": "",
         "liConnect": "",
@@ -1738,7 +1661,7 @@
         "followupEmail": ""
       },
       "createdAt": "2026-12-11T06:45:00.252Z",
-      "updatedAt": "2026-12-11T06:45:00.252Z",
+      "updatedAt": "2026-12-11T07:51:54.767Z",
       "source": "manual",
       "audit": {
         "triggerStatus": "Unverified",
@@ -1846,13 +1769,13 @@
       "channel": "LinkedIn",
       "fundingHistory": "",
       "priority": false,
-      "contactName": "",
-      "contactDesignation": "",
+      "contactName": "Honey Mehta",
+      "contactDesignation": "Co-founder (supply chain responsibility)",
       "researchStatus": "Candidate pool",
       "outreachStatus": "Not started",
       "lastContacted": "",
       "followUpDate": "",
-      "notes": "Lead confirmed. No owned vs franchise split found. Founder-led; no finance or ops leader and no LinkedIn page found; headcount unverified. Probably too small for a full spend platform today. Hospitality fit score (analyst judgement, 0-25 each): product fit 7, operational complexity 9, growth trigger 8, decision-maker access 4 = 28/100.",
+      "notes": "Lead confirmed. No owned vs franchise split found. Founder-led; no finance or ops leader and no LinkedIn page found; headcount unverified. Probably too small for a full spend platform today. Hospitality fit score (analyst judgement, 0-25 each): product fit 7, operational complexity 9, growth trigger 8, decision-maker access 4 = 28/100. | 2026-12-11: Leadership info supplied by the user from a third-party research summary (not independently checked by me). Finance owner NOT FOUND: this person is a founder/operations/leadership contact, not a finance role. LinkedIn URL supplied (unconfirmed): https://in.linkedin.com/in/honey-mehta-460aa0102. Also supplied: Rohit Narang (Co-founder), Niraj Khatter (Partner, operations). No funding found. | 2026-12-11 Contact enrichment supplied by the user (public research); LinkedIn not opened by me: https://in.linkedin.com/in/honey-mehta-460aa0102. Finance owner NOT FOUND - verify.",
       "drafts": {
         "firstEmail": "",
         "liConnect": "",
@@ -1860,7 +1783,7 @@
         "followupEmail": ""
       },
       "createdAt": "2026-12-11T06:45:01.184Z",
-      "updatedAt": "2026-12-11T06:45:01.184Z",
+      "updatedAt": "2026-12-11T07:51:55.561Z",
       "source": "manual",
       "audit": {
         "triggerStatus": "Unverified",
@@ -1968,13 +1891,13 @@
       "channel": "LinkedIn",
       "fundingHistory": "",
       "priority": false,
-      "contactName": "",
-      "contactDesignation": "",
+      "contactName": "MD Farhan",
+      "contactDesignation": "Co-founder & Director of Operations",
       "researchStatus": "Candidate pool",
       "outreachStatus": "Not started",
       "lastContacted": "",
       "followUpDate": "",
-      "notes": "Mostly franchise (8% royalty). A reported \"200 stores in 3 years\" claim has no source I could open. About 70 staff and ₹4.6 Cr turnover as of 2023. No finance leader or LinkedIn page found. Hospitality fit score (analyst judgement, 0-25 each): product fit 8, operational complexity 11, growth trigger 4, decision-maker access 4 = 27/100.",
+      "notes": "Mostly franchise (8% royalty). A reported \"200 stores in 3 years\" claim has no source I could open. About 70 staff and ₹4.6 Cr turnover as of 2023. No finance leader or LinkedIn page found. Hospitality fit score (analyst judgement, 0-25 each): product fit 8, operational complexity 11, growth trigger 4, decision-maker access 4 = 27/100. | 2026-12-11: Leadership info supplied by the user from a third-party research summary (not independently checked by me). Finance owner NOT FOUND: this person is a founder/operations/leadership contact, not a finance role. Also supplied: Gagan Anand (Founder; LinkedIn https://in.linkedin.com/in/g-anand-93bb85253, unconfirmed), R.P. Mishra (CEO). No funding found. | 2026-12-11 Contact enrichment supplied by the user (public research); LinkedIn not opened by me: https://scuzointernational.com/about-us/. Source is the company about page, not LinkedIn. Operations contact, not finance. Finance owner NOT FOUND - verify.",
       "drafts": {
         "firstEmail": "",
         "liConnect": "",
@@ -1982,7 +1905,7 @@
         "followupEmail": ""
       },
       "createdAt": "2026-12-11T06:45:01.913Z",
-      "updatedAt": "2026-12-11T06:45:01.913Z",
+      "updatedAt": "2026-12-11T07:51:56.485Z",
       "source": "manual",
       "audit": {
         "triggerStatus": "Unverified",
