@@ -210,3 +210,13 @@ test('candidate pool companies are excluded from the headline numbers; priority 
   assert.equal(mw.watchlist, 1);
   await j('/api/companies/' + w.data.id, { method: 'DELETE' });
 });
+
+test('objection reply can be edited, with validation', async () => {
+  const list = (await j('/api/objections')).data;
+  assert.ok(list.length >= 1);
+  assert.equal((await j('/api/objections/' + list[0].id, { method: 'PUT', body: { reply: '' } })).status, 400);
+  assert.equal((await j('/api/objections/nope', { method: 'PUT', body: { reply: 'x' } })).status, 404);
+  const ok = await j('/api/objections/' + list[0].id, { method: 'PUT', body: { reply: 'Updated reply.' } });
+  assert.equal(ok.status, 200);
+  assert.equal((await j('/api/objections')).data[0].reply, 'Updated reply.');
+});
