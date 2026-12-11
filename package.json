@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "description": "Prospect research, verification and outreach drafting for Indian consumer brands that just raised funding. No external dependencies.",
   "type": "module",
+  "main": "api/index.js",
   "private": true,
   "scripts": {
     "start": "node lib/http.js",
