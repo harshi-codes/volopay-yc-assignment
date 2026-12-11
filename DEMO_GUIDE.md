@@ -1,32 +1,29 @@
 # Two-minute product walkthrough
 
-Start with `npm start` and the app open on **Dashboard**. Reset to a clean state first if you edited things: `curl -X POST localhost:3000/api/reset -H 'Content-Type: application/json' -d '{"confirm":"RESET"}'`.
+Open the live app on **Dashboard**. It asks for the shared password. (Local run: `npm start`.)
 
-## 0:00 – Dashboard (20s)
-"This tracks Indian consumer brands that just raised a round and are opening stores. Every number is computed from the research, not typed in. Twelve companies, all with two independent sources for the funding, but none has a confirmed finance contact yet. Nine are ready to draft, zero are ready to send. I'd rather show that honestly than inflate it."
+## 0:00 – Dashboard (25s)
+"This tracks two kinds of prospect: recently funded Indian consumer brands, and hospitality or food businesses that run many locations. Every number is computed from stored research, not typed in. Seven companies are qualified, seven are candidates, four are on a watchlist because they have no recent trigger. Five are priority targets. Zero are ready to send, because no finance contact is confirmed in the tool yet. I would rather show that honestly."
 
-## 0:20 – Company page: Boba Bhai (30s)
-Click **Boba Bhai** in Top opportunities.
-- "Funding source plus an independent second source on a different website. That is what makes it Verified."
-- "The only CFO name I found, Kishore SM, is on a data-aggregator page, so the audit says Aggregator only. If I verify his LinkedIn profile and paste the URL, the status becomes Identified and the company becomes Ready." (Only do this live with a profile you have really checked.)
+## 0:25 – A priority company: Boba Bhai (25s)
+Open **Boba Bhai**.
+- "Funding source plus a second source on a different site, both dated 19 November. That is what makes the trigger Verified."
+- "The CFO name sits on an aggregator profile, so the tool says Aggregator only until a LinkedIn URL is added."
 - Point to the **Hypothesis, not verified** label on pain points.
 
-## 0:50 – Where Claude got it wrong (30s)
-Go to **Company Discovery**, open **Basil**.
-- "Basil first looked like a single-source rumour. A second search found Inc42 and BW Disrupt, both dated or confirming the round, so it is now Verified. Before that, the tool blocked it from outreach, which is what I want from it."
-- Show **Theater**: "Outside the date range, flagged." Show **Fatehpuria**: "Off-market, kept visible."
-- Show a founder-only company (**Boldfit**): "A founder is never counted as the CFO."
+## 0:50 – The hospitality angle: goSTOPS (30s)
+Open **goSTOPS**.
+- "A hostel network with 30+ locations that just opened Indore. Each property has local vendors, repairs and supplies, which is exactly the spend a finance team struggles to see."
+- "I am honest about the weak parts: the funding is from March 2025, so the tool flags it as outside the date window, and the Indore news is a press release I could not open myself."
+- Then open **Company Discovery**, switch the list to **Candidate pool**: Chowman, Zostel, Treebo, Iceberg, Tossin, Scuzo. "I researched these but did not qualify them. Chowman claimed 39 more outlets, but I found no source for that number."
 
-## 1:20 – Outreach (25s)
-Open **Outreach → Boba Bhai**. Show the four drafts. "Built only from fields on the company page: round, investor, 250–300 outlets. Placeholders stay until a finance contact is verified. Nothing is sent." Switch to **GIVA** to show a warning when the contact is missing.
+## 1:20 – Where Claude got it wrong (25s)
+Show `MISTAKES_LOG.md`. "A source labelled Inc42 was a dead link. A CFO name came only from an aggregator. A reported '39 new outlets' appears in no source."
+Show **Watchlist** (Theater, Fae Beauty, Snitch, Bonkers Corner): "Real funding, but no recent trigger, so they are parked, not deleted."
 
-## 1:45 – Rerun next month (15s)
-Open **Research Engine**. "Change the date window or stages, copy the generated prompt into Claude, import the CSV it returns. New rows land as Needs verification. No code changes."
+## 1:45 – Outreach and rerun (15s)
+Open **Outreach → goSTOPS**: "Drafts use only fields on the company page. Nothing is sent." Then **Research Engine**: "Change the market or date window, copy the prompt into Claude, import the CSV it returns."
 
-## Likely follow-up change (15-minute task with Claude)
-Practice one, for example: add a new filter, add a new draft type, or change the score weights in `lib/audit.js`. Run `npm test` after.
-
-## Questions to be ready for
-- *Why is only one lead “ready”?* Because only one has a sourced finance contact.
-- *Why no live research?* It needs a paid API key I was not asked to add. The import workflow is the honest fallback.
-- *How do you know a date is right?* Two independent sources and a confirmed date, else it stays Unverified.
+## Before you demo
+- Open every priority company's source links first. Some publisher pages block automated checks, so see them in your own browser.
+- Do not claim a finance contact is verified until you have opened their profile.

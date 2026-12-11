@@ -1,6 +1,6 @@
 # Drafts (not sent)
 
-Rule used: only claim what the source says. Finance owner names are blank until verified; replace `[Name]` after checking LinkedIn.
+Rule used: only claim what the source says. Contact names were supplied as publicly verified (Kishore SM, Aditya Todi, Pushpinder Kaur, Nikhil Agarwal). Confirm each on LinkedIn before sending; Boldfit's only known contact is an operations lead, so it keeps `[Name]`. Nothing here has been sent.
 
 ## First touch (5 priority targets: Boba Bhai, GIVA, Boldfit, Troovy, goSTOPS)
 
@@ -9,21 +9,21 @@ Subject: 250+ outlets in 12 months — how will you see outlet spend?
 Hi Kishore, congrats on the $18M Series B led by Left Lane. With 250-300 outlets planned over the next 12 months, every opening brings new vendors and day-to-day outlet spend. Volopay gives finance one place to issue cards, set approvals and see spend by outlet, synced to your accounting. Worth 15 minutes to see if it fits how you're planning to run openings?
 
 **2. GIVA — LinkedIn message**
-Hi [Name], saw the Multiples-led round and the plan for 160 new stores in FY27. New stores plus new manufacturing usually mean finance gets many more vendors and approvals to track. Volopay helps finance teams control that spend before it becomes month-end cleanup. Happy to share how other fast-opening retail teams set it up?
+Hi Aditya, saw the Multiples-led round and the plan for 160 new stores in FY27. New stores plus new manufacturing usually mean finance gets many more vendors and approvals to track. Volopay helps finance teams control that spend before it becomes month-end cleanup. Happy to share how other fast-opening retail teams set it up?
 
 **3. Boldfit — email**
 Subject: After the Series B — store spend and marketing cards
-Hi [Name], congrats on the Series B. Moving into retail alongside heavy marketing spend means more people spending on more tools. Volopay lets finance issue cards with limits per person or campaign, route approvals, and sync to accounting. Would a 15-minute look be useful?
+Hi [Name], congrats on the Series B. Moving into retail alongside marketing spend means more people spending on more tools. Volopay lets finance issue cards with limits per person or campaign, route approvals, and sync to accounting. Would a 15-minute look be useful?
 
 **4. Troovy — LinkedIn message**
-Hi [Name], congrats on the Series B with Fireside. With manufacturing, quick commerce and offline distribution all scaling, vendor payments and approvals multiply quickly. Volopay helps finance keep vendor payments and spend approvals in one place. Open to a short chat?
+Hi Pushpinder, congrats on the Series B with Fireside. With manufacturing, quick commerce and offline distribution all scaling, vendor payments and approvals multiply quickly. Volopay helps finance keep vendor payments and spend approvals in one place. Open to a short chat?
 
 **5. goSTOPS — LinkedIn message**
-Hi [Name], saw goSTOPS has opened in Indore, adding to 30+ locations. As properties multiply, finance usually inherits many small local vendor payments and approvals. Volopay gives finance per-property cards and one approval view. Open to a short chat?
+Hi Nikhil, saw goSTOPS has opened in Indore, adding to 30+ locations. As properties multiply, finance usually inherits many small local vendor payments and approvals. Volopay gives finance per-property cards and one approval view. Open to a short chat?
 
 Email version
 Subject: 30+ locations, one view of spend
-Hi [Name], congrats on the Indore launch. With 30+ goSTOPS locations, every property has its own repairs, supplies and local vendors. Volopay lets finance issue cards with limits per property or manager, route approvals, and see spend by location in one place.
+Hi Nikhil, congrats on the Indore launch. With 30+ goSTOPS locations, every property has its own repairs, supplies and local vendors. Volopay lets finance issue cards with limits per property or manager, route approvals, and see spend by location in one place.
 Would a 15-minute walkthrough be useful? If someone else owns finance operations, could you point me to them?
 
 ## Follow-up (day 5, no reply)

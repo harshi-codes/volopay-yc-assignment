@@ -40,3 +40,6 @@ Finance and operations leaders for all seven (Zostel's COO and AVP Finance come 
 
 ## Sources checked directly
 goSTOPS: Entrepreneur India (2025-03-11), Skift (2025-03-17), gostops.com, LinkedIn company page. Chowman and Tossin: Indian Retailer (2026-05-18, 2026-11-25). Other claims are as reported by the research agents with the URLs recorded in each company's notes and fields.
+
+## Update after the contacts and source audit
+Qualified list is now 7 (Boba Bhai, GIVA, Boldfit, Troovy, goSTOPS, The Croffle Guys, Basil). Candidate pool: Chowman, Zostel, Treebo, Iceberg, Tossin, Scuzo, plus Comet (Jaipur store opened 2026-11-17). Watchlist: Theater, Fae Beauty, Snitch, Bonkers Corner. This is below the 10-15 target; promoting Chowman or Comet once each has a finance owner and a dated trigger would bring it to 9.

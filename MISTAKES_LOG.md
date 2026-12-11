@@ -16,3 +16,7 @@ Rule that came out of this: every row needs a source URL and a verification_stat
 9. **Founder article stored as a finance source.** Importing the original CSV put the founder-source link into the finance-source field for founder-only companies. Fixed: it now goes into a separate founder-source field.
 10. **Headquarters guessed from a search summary.** GIVA, Troovy, Theater and Croffle HQs were only verified after reading the fetched pages. Basil's "Bengaluru" turned out to be the article author's location, so it stays blank.
 11. **CFO name from an aggregator.** The tool now refuses to call a name "Identified" if it only appears on an aggregator profile.
+12. **Taking a lead on trust.** Chowman's reported "39 additional outlets" appears in no source seen; the plan is 100 outlets by 2030. The Mumbai and Shark Tank assumptions were also wrong (Kolkata-based, no link found).
+13. **An unsupported claim in a company record.** GIVA's record mentioned a Rs 90 Cr BlackSoil debt line that the cited page does not contain. Flagged as unconfirmed instead of left as fact.
+14. **Wording that outran the sources.** A Boldfit draft said "heavy marketing spend"; the sources only mention marketing. Reworded.
+15. **Press release treated as proof.** goSTOPS's Indore launch comes from a paid release I could not open. Marked as partly supported.

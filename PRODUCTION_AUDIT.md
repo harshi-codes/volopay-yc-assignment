@@ -61,3 +61,20 @@ Production build tested locally with `NODE_ENV=production`, a mock Upstash, and 
 
 ## Update 2026-12-11 (after the audit)
 The live data was revised after this audit (4 weak companies removed, Snitch, Bonkers Corner, Fae Beauty and goSTOPS added, 6 hospitality candidates in a pool). The table above describes the audited seed data. See HOSPITALITY_RESEARCH.md for the current strategy, and `data/backups/` for the pre-revision snapshot. The seed files (`data/targets.csv`, tests) still reflect the original 12 and have not been synced to the live site.
+
+## Source audit of the five priority companies (2026-12-11)
+Every source URL was fetched with a script (page text, publication metadata and key phrases checked). Result per company:
+
+| Company | Trigger and date | Result |
+|---|---|---|
+| Boba Bhai | $18M Series B led by Left Lane, 2026-11-19 | Inc42 (dated 2026-11-19) and Indian Startup News (2026-11-19, 250-300 outlets in 12 months) support the draft. YourStory confirmation URL showed a browser challenge, so it is **not re-verified**. CFO name comes from an aggregator page |
+| GIVA | ~Rs 975 Cr led by Multiples, 2026-11-03 | Inc42 supports the round, 160 stores in FY27 and manufacturing. YourStory **not re-verified** (blocked). The "Rs 90 Cr BlackSoil debt" line is **not in the cited page**: flagged unconfirmed |
+| Boldfit | ~$42M Series B led by Bharat Value Fund, 2026-10-12 | Dealroom and Inc42 (both 2026-10-12) support round and retail expansion. The YourStory funding URL **not re-verified** (blocked). Draft wording "heavy marketing spend" was softened |
+| Troovy | Rs 100 Cr Series B led by Fireside, 2026-10-27 | Entrepreneur India and Inc42 (both 2026-10-27) support the round, offline expansion, manufacturing and quick commerce. YourStory **not re-verified** (blocked) |
+| goSTOPS | Series A Rs 35 Cr led by Blume, 2025-03-11 | Entrepreneur India (2025-03-11) confirms; Skift page is dated 2025-03-18. **Stale** (outside date window). Indore launch rests on a ThePrint paid release (2026-12-03) that I could not open; the official homepage lists an Indore hostel but gives no date, so "opened in Indore" is only partly supported |
+
+Contacts supplied by the user as publicly verified and entered without a source URL: Aditya Todi (GIVA CFO; Parag Garg VP Finance as alternate), Pushpinder Kaur (Troovy, exact title unverified), Nikhil Agarwal (goSTOPS AVP Finance), Kishore SM (Boba Bhai CFO; Inc42 profile lists CFO). The app shows these as "Unsourced" or "Aggregator only" until a LinkedIn or other source URL is added. Boldfit's contact Oliver Kaye is COO, recorded as an operations contact; Boldfit's finance owner is unverified.
+
+Status changes: Theater, Fae Beauty, Snitch, Bonkers Corner moved to Watchlist (no recent trigger). Comet moved to Candidate pool: a Pacific Mall (Jaipur) store opening on 2026-11-17 is confirmed by Indian Retailer (2026-11-17) and D2C Insider (2026-11-18); the two are not fully independent.
+
+Qualified list is now 7 companies, below the 10-15 target. Final live data backup: `data/backups/prod-2026-12-11-final-after-audit.json`. The repo seed has not been synced.

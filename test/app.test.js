@@ -203,4 +203,10 @@ test('candidate pool companies are excluded from the headline numbers; priority 
   const m = (await j('/api/metrics')).data;
   assert.equal(m.total, before.total + 1); assert.equal(m.priorityTargets, before.priorityTargets + 1);
   await j('/api/companies/' + add.data.id, { method: 'DELETE' });
+  const w = await j('/api/companies', { method: 'POST', body: { name: 'Watch Test Co', researchStatus: 'Watchlist' } });
+  assert.equal(w.status, 200);
+  const mw = (await j('/api/metrics')).data;
+  assert.equal(mw.total, before.total, 'watchlist companies are not counted as researched');
+  assert.equal(mw.watchlist, 1);
+  await j('/api/companies/' + w.data.id, { method: 'DELETE' });
 });
