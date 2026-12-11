@@ -58,3 +58,6 @@ Production build tested locally with `NODE_ENV=production`, a mock Upstash, and 
 5. **Research gaps:** eight websites blank; Fatehpuria should be replaced; three weak-fit rows; two outside the window.
 6. Single-user design (one JSON document); no backups of hosted data beyond your Redis plan.
 7. Not tested on phones or with screen readers. Live in-app research was not built (needs a paid API).
+
+## Update 2026-12-11 (after the audit)
+The live data was revised after this audit (4 weak companies removed, Snitch, Bonkers Corner, Fae Beauty and goSTOPS added, 6 hospitality candidates in a pool). The table above describes the audited seed data. See HOSPITALITY_RESEARCH.md for the current strategy, and `data/backups/` for the pre-revision snapshot. The seed files (`data/targets.csv`, tests) still reflect the original 12 and have not been synced to the live site.
