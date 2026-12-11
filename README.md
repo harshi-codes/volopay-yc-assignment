@@ -78,6 +78,7 @@ Vercel Hobby is free but limited to non-commercial personal use per [Vercel's fa
 | `VOLO_DB` | No | Local database file path |
 | `DB_KEY` | No | Redis key name (default `volopay-growth:db`) |
 | `STORAGE` | No | Force `file` or `upstash` |
+| `PUBLIC_ACCESS` | No | Set to `1` to turn the password off. Anyone with the URL can then read, edit and delete data |
 | `ALLOW_RESET` | No | Temporarily allow `POST /api/reset` in production |
 | `VOLO_NOW` | No | Pin the date (`YYYY-MM-DD`) for tests and demos |
 

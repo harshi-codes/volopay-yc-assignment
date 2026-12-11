@@ -123,3 +123,10 @@ test('api entry restores the original path that the Vercel rewrite moves into __
   const r = await fetch(base + '/api?__p=/api/health');
   assert.equal(r.status, 200);
 });
+
+test('PUBLIC_ACCESS=1 is the only way to turn the password off', async () => {
+  process.env.PUBLIC_ACCESS = '1';
+  assert.equal((await call('/api/companies', { headers: {} })).status, 200);
+  delete process.env.PUBLIC_ACCESS;
+  assert.equal((await call('/api/companies', { headers: {} })).status, 401);
+});
