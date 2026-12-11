@@ -78,3 +78,6 @@ Contacts supplied by the user as publicly verified and entered without a source 
 Status changes: Theater, Fae Beauty, Snitch, Bonkers Corner moved to Watchlist (no recent trigger). Comet moved to Candidate pool: a Pacific Mall (Jaipur) store opening on 2026-11-17 is confirmed by Indian Retailer (2026-11-17) and D2C Insider (2026-11-18); the two are not fully independent.
 
 Qualified list is now 7 companies, below the 10-15 target. Final live data backup: `data/backups/prod-2026-12-11-final-after-audit.json`. The repo seed has not been synced.
+
+### Correction (2026-12-11, outreach rewrite)
+The GIVA "Rs 90 Cr BlackSoil debt" line was flagged earlier because the cited Inc42 page does not contain it. A different page (Indian Startup News, 2026-11-28) does, and I confirmed it there, so the claim is now sourced to that page. goSTOPS's Indore launch (2026-12-03) and Fraz launch (2026-11-25) were confirmed on WebIndia123 copies of the press releases; both are paid releases. Vinay Rotti (Boldfit) and Nikhil Agarwal (goSTOPS) were not found on any accessible page, so their drafts use [Name].

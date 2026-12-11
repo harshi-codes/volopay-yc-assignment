@@ -92,7 +92,7 @@ See `.env.example`. Never commit real values.
 4. In Vercel, import the project with Framework Preset "Other", no build command, no output directory.
 5. Add `APP_PASSWORD`, `UPSTASH_REDIS_REST_URL`, `UPSTASH_REDIS_REST_TOKEN` as environment variables (Production).
 6. Deploy. Open `/api/health` (should say `"storage":"upstash"`), then the home page and sign in.
-7. On the first request the database is seeded from `data/targets.csv` and `OUTREACH.md`. Check Dashboard shows 12 companies.
+7. On the first request the database is seeded from `data/targets.csv` and `OUTREACH.md`. Check Dashboard shows 12 companies (this is the original seed; the live site has since been revised, see HOSPITALITY_RESEARCH.md).
 8. Before sharing the link: make a change, reload, and confirm it persisted.
 
 Rehearse production mode offline with no accounts:
@@ -132,3 +132,9 @@ Discovery → **Add company**. Only the name is required. To reach "Verified", g
 ## Files
 
 `PLAN.md` (Task 1), `data/targets.csv` (Task 2 research, audited; the pre-audit copy is `data/targets.original.csv`), `OUTREACH.md` (Task 3), `VIDEO_SCRIPT.md`, `DEMO_GUIDE.md`, `MISTAKES_LOG.md`, `PRODUCTION_AUDIT.md`.
+
+## Current state (2026-12-11)
+- Live data differs from the repo seed: 9 qualified companies, 5 candidates and 4 watchlist. Five priority targets: Boba Bhai, GIVA, Boldfit, Troovy, goSTOPS. Backups of the live data are in `data/backups/`.
+- Outreach: each priority company has four drafts (LinkedIn note under 200 characters, LinkedIn follow-up, first email, day-5 follow-up). `OUTREACH.md` mirrors what is saved in the app, and the seed reads it. Nothing is sent by the tool.
+- `PUBLIC_ACCESS=1` turns the password off. Remove that Vercel variable and redeploy to enforce `APP_PASSWORD`.
+- Contacts are partially verified: see the company notes in the app and `OUTREACH.md`.

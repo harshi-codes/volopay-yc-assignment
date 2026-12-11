@@ -27,3 +27,6 @@ Funding news -> **Outbound** to the finance owner -> invitees to a **CFO dinner*
 **What I skip, and why:** large paid ads (the buyer is a handful of people we can name), and a big conference booth (slow, expensive, no reason-to-reply). The dinner waits because it only works with warm invitees.
 
 **Number that tells us it is working:** replies from named finance owners per 10 outreach, and meetings booked within 30 days.
+
+## Addendum (2026-12-11): second segment
+The target market now has two parts that share one problem, spend spreading across many sites: (1) recently funded Indian consumer brands opening stores or outlets, and (2) hospitality and food businesses with many locations (hostels, hotels, restaurant and dessert chains). Funded brands are scored on a dated funding trigger; multi-location businesses are scored on expansion evidence, ownership model and access to a finance owner. goSTOPS is the first hospitality priority. See HOSPITALITY_RESEARCH.md. The motions and ranking above are unchanged.

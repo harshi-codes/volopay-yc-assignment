@@ -22,7 +22,7 @@ Show `MISTAKES_LOG.md`. "A source labelled Inc42 was a dead link. A CFO name cam
 Show **Watchlist** (Theater, Fae Beauty, Snitch, Bonkers Corner): "Real funding, but no recent trigger, so they are parked, not deleted."
 
 ## 1:45 – Outreach and rerun (15s)
-Open **Outreach → goSTOPS**: "Drafts use only fields on the company page. Nothing is sent." Then **Research Engine**: "Change the market or date window, copy the prompt into Claude, import the CSV it returns."
+Open **Outreach → goSTOPS**: "Four messages per company: a LinkedIn note, a follow-up after they accept, a first email, and a day-5 follow-up. Each cites a development I opened and checked, and the evidence sits in the company notes. Nothing is sent." Mention the objection reply to 'we already use cards and Tally': Volopay sits beside the accounting software, not in place of it. Then **Research Engine**: "Change the market or date window, copy the prompt into Claude, import the CSV it returns."
 
 ## Before you demo
 - Open every priority company's source links first. Some publisher pages block automated checks, so see them in your own browser.

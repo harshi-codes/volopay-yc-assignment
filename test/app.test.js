@@ -75,7 +75,7 @@ test('metrics are computed from data and move when data changes', async () => {
   const m1 = (await j('/api/metrics')).data;
   assert.equal(m1.total, 12); assert.equal(m1.verifiedTriggers, 12); assert.equal(m1.financeIdentified, 0);
   assert.equal(m1.readyForOutreach, 0); assert.equal(m1.readyToDraft, 9); assert.equal(m1.outdated, 2);
-  assert.equal(m1.draftsGenerated, 10);
+  assert.equal(m1.draftsGenerated, 17); // four full sets from OUTREACH.md plus Shree's retired draft
   const b = await byName('Boba Bhai');
   await j('/api/companies/' + b.id, { method: 'PUT', body: { linkedinUrl: 'https://www.linkedin.com/in/example' } });
   const m2 = (await j('/api/metrics')).data;
