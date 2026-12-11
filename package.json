@@ -1,0 +1,14 @@
+{
+  "name": "volopay-growth-intelligence",
+  "version": "1.0.0",
+  "description": "Prospect research, verification and outreach drafting for Indian consumer brands that just raised funding. No external dependencies.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

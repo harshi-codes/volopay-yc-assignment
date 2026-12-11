@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Growth Intelligence</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div class="shell">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand"><span class="logo">G</span><div><strong>Growth Intelligence</strong><small>Prospect research &amp; outreach</small></div></div>
+    <nav id="nav">
+      <a href="#/dashboard" data-r="dashboard">Dashboard</a>
+      <a href="#/discover" data-r="discover">Company Discovery</a>
+      <a href="#/research" data-r="research">Research Engine</a>
+      <a href="#/outreach" data-r="outreach">Outreach</a>
+      <a href="#/tracker" data-r="tracker">Lead Tracker</a>
+    </nav>
+    <div class="side-foot">Drafting tool only. Nothing is sent automatically.</div>
+  </aside>
+  <div class="main">
+    <header class="topbar"><button class="icon-btn" id="menu" aria-label="Menu">☰</button><span id="crumb"></span></header>
+    <main id="view" tabindex="-1"></main>
+  </div>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<div id="modal-root"></div>
+<script src="/app.js" type="module"></script>
+</body>
+</html>
