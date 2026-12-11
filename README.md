@@ -51,7 +51,7 @@ Browser ──HTTPS──▶ Vercel function api/index.js ──▶ server.js ha
                      so the password covers UI + API)                                  └─ UpstashStorage Redis over HTTPS (production)
 ```
 
-- **One handler, two hosts.** `npm start` and Vercel both run the same `handle()` in `server.js`.
+- **One handler, two hosts.** `npm start` and Vercel both run the same `handle()` in `lib/http.js`.
 - **Storage adapters** (`lib/storage.js`). The whole database is one JSON document. Writes are compare-and-set (a Redis `EVAL`), and the server retries if another request changed the data first, so concurrent edits are not silently lost.
 - **Credentials stay server-side.** The database URL and token are read from environment variables only. They are never sent to the browser or stored in the document. Provider error text is never echoed.
 - **Fail closed.** On a hosted deployment the app refuses to start without a persistent database, and refuses every request until `APP_PASSWORD` is set. Local-file storage is not allowed on Vercel because its disk is temporary.
@@ -98,7 +98,7 @@ Rehearse production mode offline with no accounts:
 
 ```bash
 node test/helpers/run-mock-upstash.js              # prints a URL; leave it running
-NODE_ENV=production APP_PASSWORD=demo UPSTASH_REDIS_REST_URL=<url> UPSTASH_REDIS_REST_TOKEN=local-test-token node server.js
+NODE_ENV=production APP_PASSWORD=demo UPSTASH_REDIS_REST_URL=<url> UPSTASH_REDIS_REST_TOKEN=local-test-token node lib/http.js
 ```
 
 ## Rerun the research next month (no code edits)

@@ -14,7 +14,7 @@ delete process.env.UPSTASH_REDIS_REST_URL; delete process.env.KV_REST_API_URL;
 const { parseCsv, toCsv } = await import('../lib/csv.js');
 const { auditCompany } = await import('../lib/audit.js');
 const { generateDrafts } = await import('../lib/outreach.js');
-const { createServer } = await import('../server.js');
+const { createServer } = await import('../lib/http.js');
 
 let base; let server;
 test.before(async () => {
