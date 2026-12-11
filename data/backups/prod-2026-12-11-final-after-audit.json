@@ -1,6 +1,6 @@
 {
-  "takenAt": "2026-12-11T06:57:39.166Z",
-  "note": "Live data after the 2026-12-11 strategy revision, contacts and source audit. Not yet synced into the repo seed.",
+  "takenAt": "2026-12-11T07:36:55.292Z",
+  "note": "Live data after promoting Chowman and Comet",
   "config": {
     "marketName": "Indian consumer, hospitality and F&B brands growing across many locations",
     "description": "Consumer brands, hostels, hotels and restaurant or dessert chains in India that run many locations (stores, outlets, properties) and are expanding, so spend spreads across more people, vendors and sites.",
@@ -816,11 +816,11 @@
       "fundingHistory": "Series A ₹42.3 Cr led by Elevation Capital, 2024 (per Entrepreneur India)",
       "contactName": "",
       "contactDesignation": "",
-      "researchStatus": "Candidate pool",
+      "researchStatus": "Needs verification",
       "outreachStatus": "Not started",
       "lastContacted": "",
       "followUpDate": "",
-      "notes": "Source CSV note: Added 2026-12-11. YourStory, Entrepreneur India and Inc42 fetched, all dated 2026-09-04. Outside the default 60-day window. A regulatory filing reportedly showed Rs 98.75 Cr. | Kept as a candidate 2026-12-11: Comet opened a Pacific Mall store in Jaipur on 2026-11-17 (Indian Retailer 2026-11-17 and D2C Insider Pulse 2026-11-18, both fetched and checked; Indian Retailer is the origin so the two are not fully independent). Reports ~12 stores and a target of 20 by end of FY27. Series B (Sept 2026) is outside the date window.",
+      "notes": "Source CSV note: Added 2026-12-11. YourStory, Entrepreneur India and Inc42 fetched, all dated 2026-09-04. Outside the default 60-day window. A regulatory filing reportedly showed Rs 98.75 Cr. | Kept as a candidate 2026-12-11: Comet opened a Pacific Mall store in Jaipur on 2026-11-17 (Indian Retailer 2026-11-17 and D2C Insider Pulse 2026-11-18, both fetched and checked; Indian Retailer is the origin so the two are not fully independent). Reports ~12 stores and a target of 20 by end of FY27. Series B (Sept 2026) is outside the date window. | Promoted to the qualified list 2026-12-11 (user decision), based on the Jaipur Pacific Mall store opening on 2026-11-17. Series B (Sept 2026) is outside the date window.",
       "drafts": {
         "firstEmail": "",
         "liConnect": "",
@@ -828,7 +828,7 @@
         "followupEmail": ""
       },
       "createdAt": "2026-12-11T06:14:27.565Z",
-      "updatedAt": "2026-12-11T06:57:28.113Z",
+      "updatedAt": "2026-12-11T07:36:54.208Z",
       "source": "data/targets.csv",
       "audit": {
         "triggerStatus": "Verified",
@@ -1359,11 +1359,11 @@
       "priority": false,
       "contactName": "",
       "contactDesignation": "",
-      "researchStatus": "Candidate pool",
+      "researchStatus": "Needs verification",
       "outreachStatus": "Not started",
       "lastContacted": "",
       "followUpDate": "",
-      "notes": "The reported \"39 additional outlets\" is NOT in any source seen. Not Mumbai-based (Kolkata); no Shark Tank link found. Mostly company-owned outlets (founder 2023: franchising \"a big no\"; no newer statement). Claimed 2,000+ staff and turnover above ₹200 Cr (company-supplied). Bootstrapped, so no funding trigger. No finance or ops leader named. LinkedIn page not confirmed. Best of the candidate pool: verify a finance owner and a dated expansion announcement, then promote. Hospitality fit score (analyst judgement, 0-25 each): product fit 17, operational complexity 18, growth trigger 10, decision-maker access 6 = 51/100.",
+      "notes": "The reported \"39 additional outlets\" is NOT in any source seen. Not Mumbai-based (Kolkata); no Shark Tank link found. Mostly company-owned outlets (founder 2023: franchising \"a big no\"; no newer statement). Claimed 2,000+ staff and turnover above ₹200 Cr (company-supplied). Bootstrapped, so no funding trigger. No finance or ops leader named. LinkedIn page not confirmed. Best of the candidate pool: verify a finance owner and a dated expansion announcement, then promote. Hospitality fit score (analyst judgement, 0-25 each): product fit 17, operational complexity 18, growth trigger 10, decision-maker access 6 = 51/100. | Promoted to the qualified list 2026-12-11 (user decision). No funding event: it is bootstrapped, so its trigger shows Unverified. The case rests on expansion (about 41 outlets, plan for 100 by 2030). No finance contact yet.",
       "drafts": {
         "firstEmail": "",
         "liConnect": "",
@@ -1371,7 +1371,7 @@
         "followupEmail": ""
       },
       "createdAt": "2026-12-11T06:44:57.382Z",
-      "updatedAt": "2026-12-11T06:44:57.382Z",
+      "updatedAt": "2026-12-11T07:36:53.035Z",
       "source": "manual",
       "audit": {
         "triggerStatus": "Unverified",

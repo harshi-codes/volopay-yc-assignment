@@ -43,3 +43,5 @@ goSTOPS: Entrepreneur India (2025-03-11), Skift (2025-03-17), gostops.com, Linke
 
 ## Update after the contacts and source audit
 Qualified list is now 7 (Boba Bhai, GIVA, Boldfit, Troovy, goSTOPS, The Croffle Guys, Basil). Candidate pool: Chowman, Zostel, Treebo, Iceberg, Tossin, Scuzo, plus Comet (Jaipur store opened 2026-11-17). Watchlist: Theater, Fae Beauty, Snitch, Bonkers Corner. This is below the 10-15 target; promoting Chowman or Comet once each has a finance owner and a dated trigger would bring it to 9.
+
+Chowman and Comet were promoted to the qualified list on 2026-12-11 at the user's request, making 9 qualified, 5 candidates and 4 on the watchlist. Chowman has no funding trigger (expansion only); Comet's trigger is the Jaipur store opening.
